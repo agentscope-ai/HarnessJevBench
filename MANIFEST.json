@@ -1,11 +1,11 @@
 {
   "benchmark": "HarnessJevBench",
   "benchmark_version": "0.5",
-  "release_version": "0.5.17",
+  "release_version": "0.5.18",
   "frozen_at": "2026-10-22",
   "published_format_at": "2026-10-26",
   "record_format": "harnessjevbench.public.v1",
-  "revision_note": "Renames the three public Blink model IDs and display names to Piccolo-27B, Piccolo-9B and Piccolo-4B. Original checkpoint revisions and inference provenance are preserved. Bilingual README, evaluation references and optional replay IDs are synchronized. Task data, inference/scoring/model-service code, all prediction values and all twelve model scores are unchanged; no new inference was performed.",
+  "revision_note": "Synchronizes the eleven-model website leaderboard on 2026-11-05. Preserves the previous twelve-model replay baseline and adds an explicit replay reference argument. Task data and scoring rules are unchanged.",
   "source_records_sha256": "b07fa655d9a0083d72519b390b0b806d3b247c3d7093e29c74190e3567728aaa",
   "records_sha256": "470b1e53b89049f34b801522d3354d573aa19cd876bd965f266c0e0656fd9768",
   "algorithm": "sha256",
@@ -13,27 +13,28 @@
     ".github/workflows/validate.yml": "90525eec9d19414036adf41f6467eb2c4a3c9b3c6f03f76386292e474b176442",
     ".gitignore": "0ab1160a5d0494b49bf28905926df5533ddb26383c8b337730f326ddfdc21d03",
     "LICENSE.md": "540df6cec1e0e311540bc758069c6423edbaa173ee2227eac2a604b01dbc89bd",
-    "README.md": "90c0306459d4bcddde02c6d738ca4546354725c13c92354064ca4c4fd0a06d56",
-    "README.zh-CN.md": "4b7ee5672bdd24b5d8c2f522e54a502959abce936d6473102d7cd06da4b0aa0f",
+    "README.md": "542677f91ca6f3d3bc94d00f9454b478438e4c2f1802cf96a690fc748ee149d3",
+    "README.zh-CN.md": "8c507b0a4d256a6a37e3f14c0435431125845a5cead469b01405dd825866876d",
     "assets/coverage.en.svg": "489ebec08bfb369b20e39561013c934ade18779fafbc56a584db92b1a68fbde7",
     "assets/coverage.zh-CN.svg": "474ce1dbbd410ec5f1c241e371eff29d8306786ba08fbf555cda7e456e83e72f",
     "benchmark/records.jsonl": "470b1e53b89049f34b801522d3354d573aa19cd876bd965f266c0e0656fd9768",
     "configs/models.json": "22a19fbb5b95b8b39657c9f78e46fbfd137d4436726b5525deb26e8da7bb5224",
-    "evaluation/__main__.py": "c591e1b918e619872e0f2437a8c5e9e22da8fd4328a493a1641f59f13eea3ccb",
+    "evaluation/__main__.py": "3f6792dd78783ff87e9b300e4e355ee9469ab9ee694f545f255fda1407cfa07c",
     "evaluation/inference.py": "c1e417998aa562e2b613b309520e609920e1aa5c8f77144c8a7b6d6b02a79947",
     "evaluation/scoring.py": "fc356e4d9c924c848a22fa415c0af22deab70c4a837df24c4b1ea5d67d11323b",
     "examples/model-services/systemone_services/__main__.py": "32cf4612de412bb6ed5eb17db8b3038acbdbd90defb809969d6dac6a9c2d2195",
     "examples/model-services/systemone_services/adapters.py": "844ffdb8881aae174bb931edb99ce78bc09c12f8ab9379063407ff1f8c3dea85",
     "examples/model-services/systemone_services/engine.py": "684c67e44330e2114c838f100085d694ac6e51d90cabb73315efbf021bd74880",
     "examples/model-services/systemone_services/profiles.json": "2ce695dbab15ace85bca2679ecb0249f801f1fc22e4fe91846bb1e746b645ced",
-    "results/leaderboard.json": "52c611439c5b65026eb36f9931688961e833942ef6e59aca0adc41bc94f61bc9",
-    "skills/harnessjevbench-eval/SKILL.md": "a4f42edde8de39328401605620808ed042aff98e3e31f24d7496fe0e68a965c8",
-    "skills/harnessjevbench-eval/references/deployment.md": "2ae114e14e7081a8f3f5548dc5752c25832c49fa91c80d87e9574194d6aff3e6",
-    "skills/harnessjevbench-eval/references/reproducibility.md": "3c8791f96b1a226a7136a9c5e28c81e676da425c4fe4110c3c18f07b0020c402",
+    "results/leaderboard.json": "b91ba1c2d4e84cf49fdc6e5834ec3989bd3346a487ff9be4b0a3603dbbad026c",
+    "skills/harnessjevbench-eval/SKILL.md": "922f344676ee8a95dfe5aec1cd1463ea987b0d8ec642854d93f605301cdb310e",
+    "skills/harnessjevbench-eval/references/deployment.md": "60725043482a9042de7a691e913299730203cee373a3d86fa6080e3baf0f6b50",
+    "skills/harnessjevbench-eval/references/reproducibility.md": "f3204300f1dcd86aa17e29842d635a3da63da2017b114e7cc9a29838a20a3ef7",
     "tests/test_inference.py": "8586ab2b0ee0695bda8ef4cbbeeee83130fc39e0bcac8ad48670c7de220efcde",
     "tests/test_model_services.py": "9957f425efa35fc6bf286ff325e2157ddf6bb168bb9c6ed8622423ff34c8fc66",
     "tests/test_python_engine.py": "722f257c99d3cba14eace724d717c23e8e554654816e6d96279905abb1cba5f5",
-    "tests/test_release.py": "759583fc0401b0fddab11fe4b6bcf095e671e1e2c36cb150856c757095c67fbc"
+    "tests/test_release.py": "759583fc0401b0fddab11fe4b6bcf095e671e1e2c36cb150856c757095c67fbc",
+    "results/replay-baseline.json": "52c611439c5b65026eb36f9931688961e833942ef6e59aca0adc41bc94f61bc9"
   },
   "external_artifacts": {
     "historical_predictions": {
@@ -41,7 +42,8 @@
       "extracted_file": "HarnessJevBench-predictions-v0.5-piccolo/predictions.jsonl",
       "predictions_sha256": "228c8a0070fbb36f56d5f696363142212a2d769c4c940d6810b5c01ad7bc682a",
       "benchmark_version": "0.5",
-      "models": 12
+      "models": 12,
+      "leaderboard_file": "results/replay-baseline.json"
     }
   }
 }

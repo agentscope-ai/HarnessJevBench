@@ -2,9 +2,9 @@
 
 The runnable wrappers and gateways are included in [`examples/model-services/`](../../../examples/model-services/). They load native author implementations or forward to an existing service, and expose `POST /v1/systemone`. Model weights and upstream runtimes remain external dependencies. Use a separate model environment for each native model; gateways require only Python 3.10+.
 
-Scope: these are the historical ten service profiles. The current leaderboard retains nine of those models and adds three Piccolo checkpoints. The OneShot profile remains a compatibility example. Piccolo model runtimes are external dependencies and are not bundled in this release; connect an owner-provided service or Python Engine with the existing contract.
+Scope: these are the historical ten service profiles. The current website snapshot has eleven models; the twelve-model archived replay baseline retains nine historical models and three Piccolo checkpoints. The OneShot profile remains a compatibility example. Piccolo model runtimes are external dependencies and are not bundled in this release; connect an owner-provided service or Python Engine with the existing contract.
 
-中文：下表保留历史十个部署配置，并非当前十二模型榜单的完整部署清单。OneShot 只保留兼容入口；三个 Piccolo checkpoint 的模型侧实现需由模型仓库提供，再接入现有 HTTP 或 Python Engine 接口。原生模型由包装服务加载官方实现；托管模型通过网关转发；StartLux 和历史 OneShot 先启动模型侧服务。Benchmark 客户端统一调用本机 `/v1/systemone`。权重、CUDA 环境和提供方密钥由部署方配置。
+中文：下表保留历史十个部署配置，并非归档十二模型快照的完整部署清单。OneShot 只保留兼容入口；三个 Piccolo checkpoint 的模型侧实现需由模型仓库提供，再接入现有 HTTP 或 Python Engine 接口。原生模型由包装服务加载官方实现；托管模型通过网关转发；StartLux 和历史 OneShot 先启动模型侧服务。Benchmark 客户端统一调用本机 `/v1/systemone`。权重、CUDA 环境和提供方密钥由部署方配置。
 
 ## 1. Prepare the service configuration
 

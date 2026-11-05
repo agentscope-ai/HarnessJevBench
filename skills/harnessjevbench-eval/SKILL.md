@@ -9,16 +9,18 @@ Run commands from this repository's root: two directories above the folder conta
 
 Public metric names are **Decision Accuracy** (`hard`, `hard_task_score`) and **Distribution Distance (TV)** (`soft`, `soft_tv_valid_only`). Keep the existing split names, output fields and scoring rules. Use [model deployment](references/deployment.md) to start the historical ten-route examples (the OneShot route is retained for compatibility, not in the current table); read [reproduction notes](references/reproducibility.md) for schema inspection or historical comparisons.
 
+The current `results/leaderboard.json` mirrors the website snapshot (11 models, synchronized 2026-11-05). Archived predictions reproduce `results/replay-baseline.json` (12 historical models); pass it explicitly with `--leaderboard`. Do not claim offline replay validates the current website measurements.
+
 ## Choose the requested operation
 
-**Reproduce the published results** when asked to evaluate the release without another model or prediction file:
+**Recompute the archived results** when the user requests historical offline validation. The current website measurements need their own prediction receipts:
 
 ```bash
 python -m evaluation verify
-python -m evaluation replay --predictions /path/to/predictions.jsonl --output runs/replay-UNIQUE_RUN_ID
+python -m evaluation replay --predictions /path/to/predictions.jsonl --leaderboard results/replay-baseline.json --output runs/replay-UNIQUE_RUN_ID
 ```
 
-Replace `UNIQUE_RUN_ID` with a new identifier; every output path must be absent. Replay reads the file explicitly supplied by `--predictions`, recomputes all twelve models and verifies their scores/coverage against `results/leaderboard.json`. Obtain and extract the separately distributed `HarnessJevBench-predictions-v0.5-piccolo.zip` first, then replace `/path/to/predictions.jsonl` with its extracted file. If that optional archive is unavailable, report the missing input rather than starting model inference. It makes no inference calls. Report it as offline scoring validation, not a new model run.
+Replace `UNIQUE_RUN_ID` with a new identifier; every output path must be absent. Replay reads the file explicitly supplied by `--predictions`, recomputes all twelve models and verifies their scores/coverage against `results/replay-baseline.json`. Obtain and extract the separately distributed `HarnessJevBench-predictions-v0.5-piccolo.zip` first, then replace `/path/to/predictions.jsonl` with its extracted file. If that optional archive is unavailable, report the missing input rather than starting model inference. It makes no inference calls. Report it as offline scoring validation, not a new model run.
 
 **Score supplied predictions** when the user provides model outputs:
 
@@ -49,7 +51,7 @@ The HTTP request contains only `model`, `state` and `questions`. Python engines 
 
 ## Ten-model SystemOne examples
 
-These are the original ten deployment profiles, not the current twelve-row leaderboard roster. The retired `OneShot` selector is kept only for historical compatibility. Piccolo is published as `Piccolo-4B`, `Piccolo-9B` and `Piccolo-27B` (checkpoint provenance is recorded in the [reproduction notes](references/reproducibility.md#model-names-and-checkpoint-identity)); its model-owned runtime must be supplied separately through the existing HTTP or Python Engine contract. Do not point a Piccolo checkpoint at the old OneShot profile or reuse the old OneShot score.
+These are the original ten deployment profiles, not the archived twelve-row leaderboard roster. The retired `OneShot` selector is kept only for historical compatibility. Piccolo is published as `Piccolo-4B`, `Piccolo-9B` and `Piccolo-27B` (checkpoint provenance is recorded in the [reproduction notes](references/reproducibility.md#model-names-and-checkpoint-identity)); its model-owned runtime must be supplied separately through the existing HTTP or Python Engine contract. Do not point a Piccolo checkpoint at the old OneShot profile or reuse the old OneShot score.
 
 The ports in `configs/models.json` are example local addresses. Launch the appropriate services before calling them, and replace endpoints with actual deployment addresses.
 
@@ -221,7 +223,7 @@ Soft predictions: one JSONL row per task/view:
 
 Compute `visible_input_sha256` over UTF-8 JSON of `{"state":view["state"],"questions":view["questions"]}` with `ensure_ascii=False, sort_keys=True, separators=(',',':'), allow_nan=False`. `evaluation.__main__.digest` implements it. Include the hash even for failed views. Unknown/duplicate task-view IDs or mismatched hashes stop scoring; correct the export/mapping rather than suppressing the check.
 
-The separately distributed historical `predictions.jsonl` is a **bundle**, with one row per model and nested `hard` and `soft` arrays. Use `replay --predictions /path/to/predictions.jsonl` for the bundle. The `score` command expects a single model's individual task/view rows, not the bundle itself. To rescore a bundled model separately, select the exact `model` ID and export its `hard` or `soft` array as JSONL to a fresh run directory.
+The separately distributed historical `predictions.jsonl` is a **bundle**, with one row per model and nested `hard` and `soft` arrays. Use `replay --predictions /path/to/predictions.jsonl --leaderboard results/replay-baseline.json` for the bundle. The `score` command expects a single model's individual task/view rows, not the bundle itself. To rescore a bundled model separately, select the exact `model` ID and export its `hard` or `soft` array as JSONL to a fresh run directory.
 
 ## Fixed rules to preserve
 

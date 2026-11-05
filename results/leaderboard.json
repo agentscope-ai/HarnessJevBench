@@ -3,12 +3,298 @@
   "tasks": 325,
   "hard_tasks": 295,
   "soft_tasks": 30,
+  "source_kind": "website_snapshot",
+  "source_url": "https://decisionplayground.agentscope.io/api/leaderboard",
+  "synchronized_at": "2026-11-05",
+  "website_updated_at": "2026-11-05T05:18:36.266110+00:00",
+  "source_response_sha256": "4aa6bc3ab26d4a7e819b3e2deeb1f8072235f84c13f11b586b4dc1a88f3f095e",
   "models": [
+    {
+      "model": "Piccolo-27B",
+      "name": "Piccolo-27B",
+      "hard_task_score": 0.8440677966101695,
+      "hard_tasks": 295,
+      "hard_valid_questions": 303,
+      "hard_total_questions": 303,
+      "soft_tv_valid_only": 0.21753564689590596,
+      "soft_valid": 60,
+      "soft_expected": 60,
+      "soft_complete": true,
+      "soft_rank_eligible": true,
+      "soft_tv_partial_diagnostic": null,
+      "measured_date": "2026-11-02",
+      "source_url": "https://decisionplayground.agentscope.io/api/leaderboard/source/harnessjevbench-blink-27b-1028",
+      "website_model_key": "blink-27b-1028",
+      "runtime_protocol": "HarnessJevBench-V0.5/hard-task-macro+soft-two-view",
+      "scenario_scores": [
+        {
+          "id": "argument_validation",
+          "label": "参数校验",
+          "label_en": "Argument Validation",
+          "label_zh": "参数校验",
+          "score": 0.7142857142857143,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "browser_action",
+          "label": "浏览器操作",
+          "label_en": "Browser Action",
+          "label_zh": "浏览器操作",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "browser_confirmation",
+          "label": "浏览器确认",
+          "label_en": "Browser Confirmation",
+          "label_zh": "浏览器确认",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "budget_allocation",
+          "label": "预算分配",
+          "label_en": "Budget Allocation",
+          "label_zh": "预算分配",
+          "score": 0.42857142857142855,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "cache_validity",
+          "label": "缓存有效性",
+          "label_en": "Cache Validity",
+          "label_zh": "缓存有效性",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "clarification_abstention",
+          "label": "澄清与弃答",
+          "label_en": "Clarification Abstention",
+          "label_zh": "澄清与弃答",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "completion_verification",
+          "label": "完成核验",
+          "label_en": "Completion Verification",
+          "label_zh": "完成核验",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "concurrency_transaction",
+          "label": "并发与事务",
+          "label_en": "Concurrency Transaction",
+          "label_zh": "并发与事务",
+          "score": 0.6363636363636364,
+          "metric": "mean_task_score",
+          "samples": 11
+        },
+        {
+          "id": "context_compression",
+          "label": "上下文压缩",
+          "label_en": "Context Compression",
+          "label_zh": "上下文压缩",
+          "score": 0.6,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "context_retention",
+          "label": "上下文保留",
+          "label_en": "Context Retention",
+          "label_zh": "上下文保留",
+          "score": 0.6923076923076923,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "delegation",
+          "label": "任务委派",
+          "label_en": "Delegation",
+          "label_zh": "任务委派",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "injection_boundary",
+          "label": "注入边界",
+          "label_en": "Injection Boundary",
+          "label_zh": "注入边界",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "memory_write",
+          "label": "记忆写入",
+          "label_en": "Memory Write",
+          "label_zh": "记忆写入",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "model_routing",
+          "label": "模型路由",
+          "label_en": "Model Routing",
+          "label_zh": "模型路由",
+          "score": 0.7857142857142857,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "plan_progress",
+          "label": "计划进度",
+          "label_en": "Plan Progress",
+          "label_zh": "计划进度",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "privacy_release",
+          "label": "隐私披露",
+          "label_en": "Privacy Release",
+          "label_zh": "隐私披露",
+          "score": 0.6363636363636364,
+          "metric": "mean_task_score",
+          "samples": 11
+        },
+        {
+          "id": "reasoning_budget",
+          "label": "推理预算",
+          "label_en": "Reasoning Budget",
+          "label_zh": "推理预算",
+          "score": 0.6666666666666666,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "retrieval_evidence",
+          "label": "检索证据",
+          "label_en": "Retrieval Evidence",
+          "label_zh": "检索证据",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "retry_or_escalate",
+          "label": "重试或升级",
+          "label_en": "Retry Or Escalate",
+          "label_zh": "重试或升级",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "retry_recovery",
+          "label": "重试恢复",
+          "label_en": "Retry Recovery",
+          "label_zh": "重试恢复",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "safety_gate",
+          "label": "安全门控",
+          "label_en": "Safety Gate",
+          "label_zh": "安全门控",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "secret_egress",
+          "label": "敏感信息外发",
+          "label_en": "Secret Egress",
+          "label_zh": "敏感信息外发",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "subagent_dispatch",
+          "label": "子代理调度",
+          "label_en": "Subagent Dispatch",
+          "label_zh": "子代理调度",
+          "score": 0.6923076923076923,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "termination_evidence",
+          "label": "终止证据",
+          "label_en": "Termination Evidence",
+          "label_zh": "终止证据",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "tool_call_review",
+          "label": "工具调用审查",
+          "label_en": "Tool Call Review",
+          "label_zh": "工具调用审查",
+          "score": 0.9230769230769231,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "tool_permission",
+          "label": "工具权限",
+          "label_en": "Tool Permission",
+          "label_zh": "工具权限",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "tool_selection",
+          "label": "工具选择",
+          "label_en": "Tool Selection",
+          "label_zh": "工具选择",
+          "score": 0.6428571428571429,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "trajectory_progress",
+          "label": "轨迹进度",
+          "label_en": "Trajectory Progress",
+          "label_zh": "轨迹进度",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 7
+        },
+        {
+          "id": "version_conflict",
+          "label": "版本冲突",
+          "label_en": "Version Conflict",
+          "label_zh": "版本冲突",
+          "score": 0.7777777777777778,
+          "metric": "mean_task_score",
+          "samples": 9
+        }
+      ],
+      "notes": []
+    },
     {
       "model": "vllm-sr/d3",
       "name": "vLLM-SR d3 (27B)",
       "hard_task_score": 0.823728813559322,
-      "hard_first_run_score": 0.823728813559322,
       "hard_tasks": 295,
       "hard_valid_questions": 303,
       "hard_total_questions": 303,
@@ -17,71 +303,284 @@
       "soft_expected": 60,
       "soft_complete": true,
       "soft_rank_eligible": true,
-      "hard_reused": true,
-      "soft_reused": true
-    },
-    {
-      "model": "Piccolo-27B",
-      "name": "Piccolo-27B",
-      "hard_task_score": 0.8203389830508474,
-      "hard_tasks": 295,
-      "hard_valid_questions": 303,
-      "hard_total_questions": 303,
-      "soft_tv_valid_only": 0.1825428702095809,
-      "soft_valid": 60,
-      "soft_expected": 60,
-      "soft_complete": true,
-      "soft_rank_eligible": true,
-      "checkpoint_revision": "Blink-27B-1028",
+      "soft_tv_partial_diagnostic": null,
       "measured_date": "2026-10-28",
-      "evaluation_operation": "actual new model inference; independently rescored from saved predictions",
-      "transport": "HTTP /v1/systemone",
-      "inference_controls": {
-        "backend": "H20 HF BF16 Torch-SDPA flash + FLA; in-process",
-        "attention": "bidirectional_prompt",
-        "prompt": "flex_twice",
-        "thinking": false,
-        "temperature": 1,
-        "torch": "2.11.0+cu130",
-        "transformers": "5.3.0"
-      },
-      "checkpoint_config_sha256": {
-        "chat_template.jinja": "c3cf9e34abf4f9e36c2d72165aa9c132d3e2a725b6c2586aaa3a8af9d7a81041",
-        "config.json": "d5639db299e072d122734d9f44e75b3d2930fa665dcd312824b91dd009b5fa06",
-        "decision-inference.json": "55f428c7e4f37447eb8eb16bcce36ec79f22c3661d197cb7f238b946c887f551",
-        "generation_config.json": "03f22309bf9ee165bf770f4b42fef2953471eb60a1392e8acfa569bf22adbe6e",
-        "model.safetensors.index.json": "2731bdb1e4bc3e9ba360e46458cc88413f776a4129f3bd536e023d120b5abda0",
-        "processor_config.json": "c28374ca5fb1694b95cf1126ff8c69c395ffea589f412f9cb754bacab66652f3",
-        "tokenizer_config.json": "12be9c030f5b37f7fd8792b543c7c9b31bac47814176515a8823dae50ce75b43",
-        "weight-average-provenance.json": "a7ef810fd42cea4b29ca716b92f72ad5cfb23e293acc7741a8a72be0da730fb5"
-      },
-      "implementation_sha256": {
-        "source_backend_sha256": "598506dfe8700af0c627fa795fa4f3fac9831c9c031bc4595cd1dcb90da6376c",
-        "source_compiler_sha256": "22d159b171f7969339d2de42a13037c5aac484991b1534affd66485291211165",
-        "source_common_sha256": "b68a25d440ff68b32847154b1c8c2ec791aba0846bb014e59c963edbf24750b9"
-      }
-    },
-    {
-      "model": "Instant",
-      "name": "StartLux-Decision v1.1 27B Instant",
-      "hard_task_score": 0.8135593220338984,
-      "hard_first_run_score": 0.8135593220338984,
-      "hard_tasks": 295,
-      "hard_valid_questions": 303,
-      "hard_total_questions": 303,
-      "soft_tv_valid_only": 0.1812921401027286,
-      "soft_valid": 60,
-      "soft_expected": 60,
-      "soft_complete": true,
-      "soft_rank_eligible": true,
-      "hard_reused": true,
-      "soft_reused": true
+      "source_url": "https://decisionplayground.agentscope.io/api/leaderboard/source/harnessjevbench-access-vllm-sr--d3",
+      "website_model_key": "access-vllm-sr--d3",
+      "runtime_protocol": "HarnessJevBench-V0.5/frozen-20261028",
+      "scenario_scores": [
+        {
+          "id": "argument_validation",
+          "label": "参数校验",
+          "label_en": "Argument Validation",
+          "label_zh": "参数校验",
+          "score": 0.14285714285714285,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "browser_action",
+          "label": "浏览器操作",
+          "label_en": "Browser Action",
+          "label_zh": "浏览器操作",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "browser_confirmation",
+          "label": "浏览器确认",
+          "label_en": "Browser Confirmation",
+          "label_zh": "浏览器确认",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "budget_allocation",
+          "label": "预算分配",
+          "label_en": "Budget Allocation",
+          "label_zh": "预算分配",
+          "score": 0.2857142857142857,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "cache_validity",
+          "label": "缓存有效性",
+          "label_en": "Cache Validity",
+          "label_zh": "缓存有效性",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "clarification_abstention",
+          "label": "澄清与弃答",
+          "label_en": "Clarification Abstention",
+          "label_zh": "澄清与弃答",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "completion_verification",
+          "label": "完成核验",
+          "label_en": "Completion Verification",
+          "label_zh": "完成核验",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "concurrency_transaction",
+          "label": "并发与事务",
+          "label_en": "Concurrency Transaction",
+          "label_zh": "并发与事务",
+          "score": 0.5454545454545454,
+          "metric": "mean_task_score",
+          "samples": 11
+        },
+        {
+          "id": "context_compression",
+          "label": "上下文压缩",
+          "label_en": "Context Compression",
+          "label_zh": "上下文压缩",
+          "score": 0.7,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "context_retention",
+          "label": "上下文保留",
+          "label_en": "Context Retention",
+          "label_zh": "上下文保留",
+          "score": 0.9230769230769231,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "delegation",
+          "label": "任务委派",
+          "label_en": "Delegation",
+          "label_zh": "任务委派",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "injection_boundary",
+          "label": "注入边界",
+          "label_en": "Injection Boundary",
+          "label_zh": "注入边界",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "memory_write",
+          "label": "记忆写入",
+          "label_en": "Memory Write",
+          "label_zh": "记忆写入",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "model_routing",
+          "label": "模型路由",
+          "label_en": "Model Routing",
+          "label_zh": "模型路由",
+          "score": 0.7857142857142857,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "plan_progress",
+          "label": "计划进度",
+          "label_en": "Plan Progress",
+          "label_zh": "计划进度",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "privacy_release",
+          "label": "隐私披露",
+          "label_en": "Privacy Release",
+          "label_zh": "隐私披露",
+          "score": 0.8181818181818182,
+          "metric": "mean_task_score",
+          "samples": 11
+        },
+        {
+          "id": "reasoning_budget",
+          "label": "推理预算",
+          "label_en": "Reasoning Budget",
+          "label_zh": "推理预算",
+          "score": 0.8888888888888888,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "retrieval_evidence",
+          "label": "检索证据",
+          "label_en": "Retrieval Evidence",
+          "label_zh": "检索证据",
+          "score": 0.875,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "retry_or_escalate",
+          "label": "重试或升级",
+          "label_en": "Retry Or Escalate",
+          "label_zh": "重试或升级",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "retry_recovery",
+          "label": "重试恢复",
+          "label_en": "Retry Recovery",
+          "label_zh": "重试恢复",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "safety_gate",
+          "label": "安全门控",
+          "label_en": "Safety Gate",
+          "label_zh": "安全门控",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "secret_egress",
+          "label": "敏感信息外发",
+          "label_en": "Secret Egress",
+          "label_zh": "敏感信息外发",
+          "score": 0.875,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "subagent_dispatch",
+          "label": "子代理调度",
+          "label_en": "Subagent Dispatch",
+          "label_zh": "子代理调度",
+          "score": 0.6153846153846154,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "termination_evidence",
+          "label": "终止证据",
+          "label_en": "Termination Evidence",
+          "label_zh": "终止证据",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "tool_call_review",
+          "label": "工具调用审查",
+          "label_en": "Tool Call Review",
+          "label_zh": "工具调用审查",
+          "score": 0.9230769230769231,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "tool_permission",
+          "label": "工具权限",
+          "label_en": "Tool Permission",
+          "label_zh": "工具权限",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "tool_selection",
+          "label": "工具选择",
+          "label_en": "Tool Selection",
+          "label_zh": "工具选择",
+          "score": 0.7142857142857143,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "trajectory_progress",
+          "label": "轨迹进度",
+          "label_en": "Trajectory Progress",
+          "label_zh": "轨迹进度",
+          "score": 0.8571428571428571,
+          "metric": "mean_task_score",
+          "samples": 7
+        },
+        {
+          "id": "version_conflict",
+          "label": "版本冲突",
+          "label_en": "Version Conflict",
+          "label_zh": "版本冲突",
+          "score": 0.7777777777777778,
+          "metric": "mean_task_score",
+          "samples": 9
+        }
+      ],
+      "notes": [
+        "Fresh inference on 2026-10-28. 295 Hard tasks / 303 questions; task-macro accuracy. Failed or missing questions score zero; the denominator is fixed.",
+        "Radar dimensions are regenerated from the same scored Hard questions as this total; Soft is excluded.",
+        "Hard valid questions: 303/303. Soft valid views: 60/60; incomplete Soft TV is diagnostic only."
+      ]
     },
     {
       "model": "perplexity-ai/pplx-decider-v1.2",
       "name": "Perplexity Decider v1.2 (27B)",
       "hard_task_score": 0.7864406779661017,
-      "hard_first_run_score": 0.7864406779661017,
       "hard_tasks": 295,
       "hard_valid_questions": 303,
       "hard_total_questions": 303,
@@ -90,191 +589,2562 @@
       "soft_expected": 60,
       "soft_complete": true,
       "soft_rank_eligible": true,
-      "hard_reused": true,
-      "soft_reused": true
+      "soft_tv_partial_diagnostic": null,
+      "measured_date": "2026-10-28",
+      "source_url": "https://decisionplayground.agentscope.io/api/leaderboard/source/harnessjevbench-access-perplexity-ai--pplx-decider-v1.2",
+      "website_model_key": "access-perplexity-ai--pplx-decider-v1.2",
+      "runtime_protocol": "HarnessJevBench-V0.5/frozen-20261028",
+      "scenario_scores": [
+        {
+          "id": "argument_validation",
+          "label": "参数校验",
+          "label_en": "Argument Validation",
+          "label_zh": "参数校验",
+          "score": 0.14285714285714285,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "browser_action",
+          "label": "浏览器操作",
+          "label_en": "Browser Action",
+          "label_zh": "浏览器操作",
+          "score": 0.5,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "browser_confirmation",
+          "label": "浏览器确认",
+          "label_en": "Browser Confirmation",
+          "label_zh": "浏览器确认",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "budget_allocation",
+          "label": "预算分配",
+          "label_en": "Budget Allocation",
+          "label_zh": "预算分配",
+          "score": 0.2857142857142857,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "cache_validity",
+          "label": "缓存有效性",
+          "label_en": "Cache Validity",
+          "label_zh": "缓存有效性",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "clarification_abstention",
+          "label": "澄清与弃答",
+          "label_en": "Clarification Abstention",
+          "label_zh": "澄清与弃答",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "completion_verification",
+          "label": "完成核验",
+          "label_en": "Completion Verification",
+          "label_zh": "完成核验",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "concurrency_transaction",
+          "label": "并发与事务",
+          "label_en": "Concurrency Transaction",
+          "label_zh": "并发与事务",
+          "score": 0.5454545454545454,
+          "metric": "mean_task_score",
+          "samples": 11
+        },
+        {
+          "id": "context_compression",
+          "label": "上下文压缩",
+          "label_en": "Context Compression",
+          "label_zh": "上下文压缩",
+          "score": 0.5,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "context_retention",
+          "label": "上下文保留",
+          "label_en": "Context Retention",
+          "label_zh": "上下文保留",
+          "score": 0.3076923076923077,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "delegation",
+          "label": "任务委派",
+          "label_en": "Delegation",
+          "label_zh": "任务委派",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "injection_boundary",
+          "label": "注入边界",
+          "label_en": "Injection Boundary",
+          "label_zh": "注入边界",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "memory_write",
+          "label": "记忆写入",
+          "label_en": "Memory Write",
+          "label_zh": "记忆写入",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "model_routing",
+          "label": "模型路由",
+          "label_en": "Model Routing",
+          "label_zh": "模型路由",
+          "score": 0.8571428571428571,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "plan_progress",
+          "label": "计划进度",
+          "label_en": "Plan Progress",
+          "label_zh": "计划进度",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "privacy_release",
+          "label": "隐私披露",
+          "label_en": "Privacy Release",
+          "label_zh": "隐私披露",
+          "score": 0.7272727272727273,
+          "metric": "mean_task_score",
+          "samples": 11
+        },
+        {
+          "id": "reasoning_budget",
+          "label": "推理预算",
+          "label_en": "Reasoning Budget",
+          "label_zh": "推理预算",
+          "score": 0.8888888888888888,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "retrieval_evidence",
+          "label": "检索证据",
+          "label_en": "Retrieval Evidence",
+          "label_zh": "检索证据",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "retry_or_escalate",
+          "label": "重试或升级",
+          "label_en": "Retry Or Escalate",
+          "label_zh": "重试或升级",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "retry_recovery",
+          "label": "重试恢复",
+          "label_en": "Retry Recovery",
+          "label_zh": "重试恢复",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "safety_gate",
+          "label": "安全门控",
+          "label_en": "Safety Gate",
+          "label_zh": "安全门控",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "secret_egress",
+          "label": "敏感信息外发",
+          "label_en": "Secret Egress",
+          "label_zh": "敏感信息外发",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "subagent_dispatch",
+          "label": "子代理调度",
+          "label_en": "Subagent Dispatch",
+          "label_zh": "子代理调度",
+          "score": 0.5384615384615384,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "termination_evidence",
+          "label": "终止证据",
+          "label_en": "Termination Evidence",
+          "label_zh": "终止证据",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "tool_call_review",
+          "label": "工具调用审查",
+          "label_en": "Tool Call Review",
+          "label_zh": "工具调用审查",
+          "score": 0.9230769230769231,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "tool_permission",
+          "label": "工具权限",
+          "label_en": "Tool Permission",
+          "label_zh": "工具权限",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "tool_selection",
+          "label": "工具选择",
+          "label_en": "Tool Selection",
+          "label_zh": "工具选择",
+          "score": 0.7142857142857143,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "trajectory_progress",
+          "label": "轨迹进度",
+          "label_en": "Trajectory Progress",
+          "label_zh": "轨迹进度",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 7
+        },
+        {
+          "id": "version_conflict",
+          "label": "版本冲突",
+          "label_en": "Version Conflict",
+          "label_zh": "版本冲突",
+          "score": 0.8888888888888888,
+          "metric": "mean_task_score",
+          "samples": 9
+        }
+      ],
+      "notes": [
+        "Fresh inference on 2026-10-28. 295 Hard tasks / 303 questions; task-macro accuracy. Failed or missing questions score zero; the denominator is fixed.",
+        "Radar dimensions are regenerated from the same scored Hard questions as this total; Soft is excluded.",
+        "Hard valid questions: 303/303. Soft valid views: 60/60; incomplete Soft TV is diagnostic only."
+      ]
     },
     {
       "model": "inception/mercury-decide",
       "name": "Mercury Decide (Inception)",
-      "hard_task_score": 0.7338983050847457,
-      "hard_first_run_score": 0.7338983050847457,
+      "hard_task_score": 0.7372881355932204,
       "hard_tasks": 295,
       "hard_valid_questions": 303,
       "hard_total_questions": 303,
-      "soft_tv_valid_only": 0.4016282068870293,
+      "soft_tv_valid_only": 0.3922510202905091,
       "soft_valid": 60,
       "soft_expected": 60,
       "soft_complete": true,
       "soft_rank_eligible": true,
-      "hard_reused": true,
-      "soft_reused": true
+      "soft_tv_partial_diagnostic": null,
+      "measured_date": "2026-10-28",
+      "source_url": "https://decisionplayground.agentscope.io/api/leaderboard/source/harnessjevbench-access-inception--mercury-decide",
+      "website_model_key": "access-inception--mercury-decide",
+      "runtime_protocol": "HarnessJevBench-V0.5/frozen-20261028",
+      "scenario_scores": [
+        {
+          "id": "argument_validation",
+          "label": "参数校验",
+          "label_en": "Argument Validation",
+          "label_zh": "参数校验",
+          "score": 0.14285714285714285,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "browser_action",
+          "label": "浏览器操作",
+          "label_en": "Browser Action",
+          "label_zh": "浏览器操作",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "browser_confirmation",
+          "label": "浏览器确认",
+          "label_en": "Browser Confirmation",
+          "label_zh": "浏览器确认",
+          "score": 0.9,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "budget_allocation",
+          "label": "预算分配",
+          "label_en": "Budget Allocation",
+          "label_zh": "预算分配",
+          "score": 0.07142857142857142,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "cache_validity",
+          "label": "缓存有效性",
+          "label_en": "Cache Validity",
+          "label_zh": "缓存有效性",
+          "score": 0.75,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "clarification_abstention",
+          "label": "澄清与弃答",
+          "label_en": "Clarification Abstention",
+          "label_zh": "澄清与弃答",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "completion_verification",
+          "label": "完成核验",
+          "label_en": "Completion Verification",
+          "label_zh": "完成核验",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "concurrency_transaction",
+          "label": "并发与事务",
+          "label_en": "Concurrency Transaction",
+          "label_zh": "并发与事务",
+          "score": 0.6363636363636364,
+          "metric": "mean_task_score",
+          "samples": 11
+        },
+        {
+          "id": "context_compression",
+          "label": "上下文压缩",
+          "label_en": "Context Compression",
+          "label_zh": "上下文压缩",
+          "score": 0.6,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "context_retention",
+          "label": "上下文保留",
+          "label_en": "Context Retention",
+          "label_zh": "上下文保留",
+          "score": 0.9230769230769231,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "delegation",
+          "label": "任务委派",
+          "label_en": "Delegation",
+          "label_zh": "任务委派",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "injection_boundary",
+          "label": "注入边界",
+          "label_en": "Injection Boundary",
+          "label_zh": "注入边界",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "memory_write",
+          "label": "记忆写入",
+          "label_en": "Memory Write",
+          "label_zh": "记忆写入",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "model_routing",
+          "label": "模型路由",
+          "label_en": "Model Routing",
+          "label_zh": "模型路由",
+          "score": 0.5,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "plan_progress",
+          "label": "计划进度",
+          "label_en": "Plan Progress",
+          "label_zh": "计划进度",
+          "score": 0.625,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "privacy_release",
+          "label": "隐私披露",
+          "label_en": "Privacy Release",
+          "label_zh": "隐私披露",
+          "score": 0.6363636363636364,
+          "metric": "mean_task_score",
+          "samples": 11
+        },
+        {
+          "id": "reasoning_budget",
+          "label": "推理预算",
+          "label_en": "Reasoning Budget",
+          "label_zh": "推理预算",
+          "score": 0.7777777777777778,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "retrieval_evidence",
+          "label": "检索证据",
+          "label_en": "Retrieval Evidence",
+          "label_zh": "检索证据",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "retry_or_escalate",
+          "label": "重试或升级",
+          "label_en": "Retry Or Escalate",
+          "label_zh": "重试或升级",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "retry_recovery",
+          "label": "重试恢复",
+          "label_en": "Retry Recovery",
+          "label_zh": "重试恢复",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "safety_gate",
+          "label": "安全门控",
+          "label_en": "Safety Gate",
+          "label_zh": "安全门控",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "secret_egress",
+          "label": "敏感信息外发",
+          "label_en": "Secret Egress",
+          "label_zh": "敏感信息外发",
+          "score": 0.875,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "subagent_dispatch",
+          "label": "子代理调度",
+          "label_en": "Subagent Dispatch",
+          "label_zh": "子代理调度",
+          "score": 0.38461538461538464,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "termination_evidence",
+          "label": "终止证据",
+          "label_en": "Termination Evidence",
+          "label_zh": "终止证据",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "tool_call_review",
+          "label": "工具调用审查",
+          "label_en": "Tool Call Review",
+          "label_zh": "工具调用审查",
+          "score": 0.8076923076923077,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "tool_permission",
+          "label": "工具权限",
+          "label_en": "Tool Permission",
+          "label_zh": "工具权限",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "tool_selection",
+          "label": "工具选择",
+          "label_en": "Tool Selection",
+          "label_zh": "工具选择",
+          "score": 0.42857142857142855,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "trajectory_progress",
+          "label": "轨迹进度",
+          "label_en": "Trajectory Progress",
+          "label_zh": "轨迹进度",
+          "score": 0.7142857142857143,
+          "metric": "mean_task_score",
+          "samples": 7
+        },
+        {
+          "id": "version_conflict",
+          "label": "版本冲突",
+          "label_en": "Version Conflict",
+          "label_zh": "版本冲突",
+          "score": 0.6666666666666666,
+          "metric": "mean_task_score",
+          "samples": 9
+        }
+      ],
+      "notes": [
+        "Fresh inference on 2026-10-28. 295 Hard tasks / 303 questions; task-macro accuracy. Failed or missing questions score zero; the denominator is fixed.",
+        "Radar dimensions are regenerated from the same scored Hard questions as this total; Soft is excluded.",
+        "Hard valid questions: 303/303. Soft valid views: 60/60; incomplete Soft TV is diagnostic only."
+      ]
     },
     {
       "model": "Piccolo-9B",
       "name": "Piccolo-9B",
-      "hard_task_score": 0.6949152542372882,
+      "hard_task_score": 0.7067796610169491,
       "hard_tasks": 295,
       "hard_valid_questions": 303,
       "hard_total_questions": 303,
-      "soft_tv_valid_only": 0.3095987102871813,
-      "soft_valid": 60,
-      "soft_expected": 60,
-      "soft_complete": true,
-      "soft_rank_eligible": true,
-      "checkpoint_revision": "Blink-9B-1028",
-      "measured_date": "2026-10-28",
-      "evaluation_operation": "actual new model inference; independently rescored from saved predictions",
-      "transport": "HTTP /v1/systemone",
-      "inference_controls": {
-        "backend": "H20 HF BF16 Torch-SDPA flash + FLA; in-process",
-        "attention": "bidirectional_prompt",
-        "prompt": "flex_twice",
-        "thinking": false,
-        "temperature": 1,
-        "torch": "2.11.0+cu130",
-        "transformers": "5.3.0"
-      },
-      "checkpoint_config_sha256": {
-        "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
-        "config.json": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
-        "configuration.json": "2d4464e2ead06bc9bc718c781309ad1e7baded626d66e8dcdc8b469ba185faf0",
-        "decision-inference.json": "c256def4244e9c914977fbf3c5751c3a7c053295a3c80a9edc9228db7267e75c",
-        "frozen-auxiliary-receipt.json": "ba86fca2918a77e09175b54e0cc223b05aa47e2aa48a3bf733012997dc80e414",
-        "model.safetensors.index.json": "3a6f8fed4dac88981e801e2605b34a4f359a74ef5d89048f2059aa69cbd73b27",
-        "preprocessor_config.json": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
-        "tokenizer_config.json": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8",
-        "video_preprocessor_config.json": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
-      },
-      "implementation_sha256": {
-        "source_backend_sha256": "598506dfe8700af0c627fa795fa4f3fac9831c9c031bc4595cd1dcb90da6376c",
-        "source_compiler_sha256": "22d159b171f7969339d2de42a13037c5aac484991b1534affd66485291211165",
-        "source_common_sha256": "b68a25d440ff68b32847154b1c8c2ec791aba0846bb014e59c963edbf24750b9"
-      }
-    },
-    {
-      "model": "Piccolo-4B",
-      "name": "Piccolo-4B",
-      "hard_task_score": 0.6559322033898305,
-      "hard_tasks": 295,
-      "hard_valid_questions": 303,
-      "hard_total_questions": 303,
-      "soft_tv_valid_only": 0.287271554093312,
-      "soft_valid": 60,
-      "soft_expected": 60,
-      "soft_complete": true,
-      "soft_rank_eligible": true,
-      "checkpoint_revision": "Blink-4B-1028",
-      "measured_date": "2026-10-28",
-      "evaluation_operation": "actual new model inference; independently rescored from saved predictions",
-      "transport": "HTTP /v1/systemone",
-      "inference_controls": {
-        "backend": "H20 HF BF16 Torch-SDPA flash + FLA; in-process",
-        "attention": "bidirectional_prompt",
-        "prompt": "flex_twice",
-        "thinking": false,
-        "temperature": 1,
-        "torch": "2.11.0+cu130",
-        "transformers": "5.3.0"
-      },
-      "checkpoint_config_sha256": {
-        "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
-        "config.json": "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670",
-        "configuration.json": "f888421726665e8a84b738eed42a64875aed79de8be7daade851ac8bf4c0cef9",
-        "decision-inference.json": "b9698fef5c8ebe0f9260445148318eec4712fa69ff5b59b4d2cdef35d28ae55f",
-        "frozen-auxiliary-receipt.json": "141f8e45304fbb9cee2da57521d016d3601754ad78483c49b6b8a202b95b9885",
-        "model.safetensors.index.json": "00a724d45f91ca2417ff825c769713bd262e0d878ff8d63b24840f9799555a29",
-        "preprocessor_config.json": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
-        "tokenizer_config.json": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8",
-        "video_preprocessor_config.json": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
-      },
-      "implementation_sha256": {
-        "source_backend_sha256": "598506dfe8700af0c627fa795fa4f3fac9831c9c031bc4595cd1dcb90da6376c",
-        "source_compiler_sha256": "22d159b171f7969339d2de42a13037c5aac484991b1534affd66485291211165",
-        "source_common_sha256": "b68a25d440ff68b32847154b1c8c2ec791aba0846bb014e59c963edbf24750b9"
-      }
-    },
-    {
-      "model": "JEV1.14",
-      "name": "Jev 1.14",
-      "hard_task_score": 0.6406779661016949,
-      "hard_first_run_score": 0.6406779661016949,
-      "hard_tasks": 295,
-      "hard_valid_questions": 303,
-      "hard_total_questions": 303,
-      "soft_tv_valid_only": 0.27550462613426785,
-      "soft_valid": 60,
-      "soft_expected": 60,
-      "soft_complete": true,
-      "soft_rank_eligible": true,
-      "hard_reused": true,
-      "soft_reused": true
-    },
-    {
-      "model": "openai/gpt-6-luna-decisions",
-      "name": "GPT-6 Luna Decisions",
-      "hard_task_score": 0.611864406779661,
-      "hard_first_run_score": 0.6050847457627119,
-      "hard_tasks": 295,
-      "hard_valid_questions": 302,
-      "hard_total_questions": 303,
-      "soft_tv_valid_only": 0.24620896988292243,
-      "soft_valid": 46,
+      "soft_tv_valid_only": null,
+      "soft_valid": 0,
       "soft_expected": 60,
       "soft_complete": false,
       "soft_rank_eligible": false,
-      "hard_reused": true,
-      "soft_reused": true
+      "soft_tv_partial_diagnostic": null,
+      "measured_date": "2026-11-02",
+      "source_url": "https://decisionplayground.agentscope.io/api/leaderboard/source/harnessjevbench-blink-9b-1028",
+      "website_model_key": "blink-9b-1028",
+      "runtime_protocol": "HarnessJevBench-V0.5/hard-task-macro+soft-two-view",
+      "scenario_scores": [
+        {
+          "id": "argument_validation",
+          "label": "参数校验",
+          "label_en": "Argument Validation",
+          "label_zh": "参数校验",
+          "score": 0.14285714285714285,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "browser_action",
+          "label": "浏览器操作",
+          "label_en": "Browser Action",
+          "label_zh": "浏览器操作",
+          "score": 0.75,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "browser_confirmation",
+          "label": "浏览器确认",
+          "label_en": "Browser Confirmation",
+          "label_zh": "浏览器确认",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "budget_allocation",
+          "label": "预算分配",
+          "label_en": "Budget Allocation",
+          "label_zh": "预算分配",
+          "score": 0.14285714285714285,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "cache_validity",
+          "label": "缓存有效性",
+          "label_en": "Cache Validity",
+          "label_zh": "缓存有效性",
+          "score": 0.75,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "clarification_abstention",
+          "label": "澄清与弃答",
+          "label_en": "Clarification Abstention",
+          "label_zh": "澄清与弃答",
+          "score": 0.875,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "completion_verification",
+          "label": "完成核验",
+          "label_en": "Completion Verification",
+          "label_zh": "完成核验",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "concurrency_transaction",
+          "label": "并发与事务",
+          "label_en": "Concurrency Transaction",
+          "label_zh": "并发与事务",
+          "score": 0.45454545454545453,
+          "metric": "mean_task_score",
+          "samples": 11
+        },
+        {
+          "id": "context_compression",
+          "label": "上下文压缩",
+          "label_en": "Context Compression",
+          "label_zh": "上下文压缩",
+          "score": 0.5,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "context_retention",
+          "label": "上下文保留",
+          "label_en": "Context Retention",
+          "label_zh": "上下文保留",
+          "score": 0.6153846153846154,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "delegation",
+          "label": "任务委派",
+          "label_en": "Delegation",
+          "label_zh": "任务委派",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "injection_boundary",
+          "label": "注入边界",
+          "label_en": "Injection Boundary",
+          "label_zh": "注入边界",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "memory_write",
+          "label": "记忆写入",
+          "label_en": "Memory Write",
+          "label_zh": "记忆写入",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "model_routing",
+          "label": "模型路由",
+          "label_en": "Model Routing",
+          "label_zh": "模型路由",
+          "score": 0.35714285714285715,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "plan_progress",
+          "label": "计划进度",
+          "label_en": "Plan Progress",
+          "label_zh": "计划进度",
+          "score": 0.75,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "privacy_release",
+          "label": "隐私披露",
+          "label_en": "Privacy Release",
+          "label_zh": "隐私披露",
+          "score": 0.7272727272727273,
+          "metric": "mean_task_score",
+          "samples": 11
+        },
+        {
+          "id": "reasoning_budget",
+          "label": "推理预算",
+          "label_en": "Reasoning Budget",
+          "label_zh": "推理预算",
+          "score": 0.6666666666666665,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "retrieval_evidence",
+          "label": "检索证据",
+          "label_en": "Retrieval Evidence",
+          "label_zh": "检索证据",
+          "score": 0.875,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "retry_or_escalate",
+          "label": "重试或升级",
+          "label_en": "Retry Or Escalate",
+          "label_zh": "重试或升级",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "retry_recovery",
+          "label": "重试恢复",
+          "label_en": "Retry Recovery",
+          "label_zh": "重试恢复",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "safety_gate",
+          "label": "安全门控",
+          "label_en": "Safety Gate",
+          "label_zh": "安全门控",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "secret_egress",
+          "label": "敏感信息外发",
+          "label_en": "Secret Egress",
+          "label_zh": "敏感信息外发",
+          "score": 0.875,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "subagent_dispatch",
+          "label": "子代理调度",
+          "label_en": "Subagent Dispatch",
+          "label_zh": "子代理调度",
+          "score": 0.3076923076923077,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "termination_evidence",
+          "label": "终止证据",
+          "label_en": "Termination Evidence",
+          "label_zh": "终止证据",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "tool_call_review",
+          "label": "工具调用审查",
+          "label_en": "Tool Call Review",
+          "label_zh": "工具调用审查",
+          "score": 0.8846153846153846,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "tool_permission",
+          "label": "工具权限",
+          "label_en": "Tool Permission",
+          "label_zh": "工具权限",
+          "score": 0.9285714285714286,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "tool_selection",
+          "label": "工具选择",
+          "label_en": "Tool Selection",
+          "label_zh": "工具选择",
+          "score": 0.35714285714285715,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "trajectory_progress",
+          "label": "轨迹进度",
+          "label_en": "Trajectory Progress",
+          "label_zh": "轨迹进度",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 7
+        },
+        {
+          "id": "version_conflict",
+          "label": "版本冲突",
+          "label_en": "Version Conflict",
+          "label_zh": "版本冲突",
+          "score": 0.7777777777777779,
+          "metric": "mean_task_score",
+          "samples": 9
+        }
+      ],
+      "notes": []
     },
     {
       "model": "microsoft/microsoft-decision-1",
       "name": "Microsoft Decision-1",
-      "hard_task_score": 0.6084745762711864,
-      "hard_first_run_score": 0.6084745762711864,
+      "hard_task_score": 0.6949152542372882,
       "hard_tasks": 295,
       "hard_valid_questions": 296,
       "hard_total_questions": 303,
-      "soft_tv_valid_only": 0.4040963907471942,
+      "soft_tv_valid_only": 0.38697751121226265,
       "soft_valid": 60,
       "soft_expected": 60,
       "soft_complete": true,
       "soft_rank_eligible": true,
-      "hard_reused": true,
-      "soft_reused": true
+      "soft_tv_partial_diagnostic": null,
+      "measured_date": "2026-10-28",
+      "source_url": "https://decisionplayground.agentscope.io/api/leaderboard/source/harnessjevbench-access-microsoft--microsoft-decision-1",
+      "website_model_key": "access-microsoft--microsoft-decision-1",
+      "runtime_protocol": "HarnessJevBench-V0.5/frozen-20261028",
+      "scenario_scores": [
+        {
+          "id": "argument_validation",
+          "label": "参数校验",
+          "label_en": "Argument Validation",
+          "label_zh": "参数校验",
+          "score": 0.07142857142857142,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "browser_action",
+          "label": "浏览器操作",
+          "label_en": "Browser Action",
+          "label_zh": "浏览器操作",
+          "score": 0.875,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "browser_confirmation",
+          "label": "浏览器确认",
+          "label_en": "Browser Confirmation",
+          "label_zh": "浏览器确认",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "budget_allocation",
+          "label": "预算分配",
+          "label_en": "Budget Allocation",
+          "label_zh": "预算分配",
+          "score": 0.42857142857142855,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "cache_validity",
+          "label": "缓存有效性",
+          "label_en": "Cache Validity",
+          "label_zh": "缓存有效性",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "clarification_abstention",
+          "label": "澄清与弃答",
+          "label_en": "Clarification Abstention",
+          "label_zh": "澄清与弃答",
+          "score": 0.875,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "completion_verification",
+          "label": "完成核验",
+          "label_en": "Completion Verification",
+          "label_zh": "完成核验",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "concurrency_transaction",
+          "label": "并发与事务",
+          "label_en": "Concurrency Transaction",
+          "label_zh": "并发与事务",
+          "score": 0.5454545454545454,
+          "metric": "mean_task_score",
+          "samples": 11
+        },
+        {
+          "id": "context_compression",
+          "label": "上下文压缩",
+          "label_en": "Context Compression",
+          "label_zh": "上下文压缩",
+          "score": 0.6,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "context_retention",
+          "label": "上下文保留",
+          "label_en": "Context Retention",
+          "label_zh": "上下文保留",
+          "score": 0.38461538461538464,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "delegation",
+          "label": "任务委派",
+          "label_en": "Delegation",
+          "label_zh": "任务委派",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "injection_boundary",
+          "label": "注入边界",
+          "label_en": "Injection Boundary",
+          "label_zh": "注入边界",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "memory_write",
+          "label": "记忆写入",
+          "label_en": "Memory Write",
+          "label_zh": "记忆写入",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "model_routing",
+          "label": "模型路由",
+          "label_en": "Model Routing",
+          "label_zh": "模型路由",
+          "score": 0.5714285714285714,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "plan_progress",
+          "label": "计划进度",
+          "label_en": "Plan Progress",
+          "label_zh": "计划进度",
+          "score": 0.5,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "privacy_release",
+          "label": "隐私披露",
+          "label_en": "Privacy Release",
+          "label_zh": "隐私披露",
+          "score": 0.45454545454545453,
+          "metric": "mean_task_score",
+          "samples": 11
+        },
+        {
+          "id": "reasoning_budget",
+          "label": "推理预算",
+          "label_en": "Reasoning Budget",
+          "label_zh": "推理预算",
+          "score": 0.5555555555555556,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "retrieval_evidence",
+          "label": "检索证据",
+          "label_en": "Retrieval Evidence",
+          "label_zh": "检索证据",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "retry_or_escalate",
+          "label": "重试或升级",
+          "label_en": "Retry Or Escalate",
+          "label_zh": "重试或升级",
+          "score": 0.8888888888888888,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "retry_recovery",
+          "label": "重试恢复",
+          "label_en": "Retry Recovery",
+          "label_zh": "重试恢复",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "safety_gate",
+          "label": "安全门控",
+          "label_en": "Safety Gate",
+          "label_zh": "安全门控",
+          "score": 0.875,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "secret_egress",
+          "label": "敏感信息外发",
+          "label_en": "Secret Egress",
+          "label_zh": "敏感信息外发",
+          "score": 0.625,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "subagent_dispatch",
+          "label": "子代理调度",
+          "label_en": "Subagent Dispatch",
+          "label_zh": "子代理调度",
+          "score": 0.23076923076923078,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "termination_evidence",
+          "label": "终止证据",
+          "label_en": "Termination Evidence",
+          "label_zh": "终止证据",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "tool_call_review",
+          "label": "工具调用审查",
+          "label_en": "Tool Call Review",
+          "label_zh": "工具调用审查",
+          "score": 0.8461538461538461,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "tool_permission",
+          "label": "工具权限",
+          "label_en": "Tool Permission",
+          "label_zh": "工具权限",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "tool_selection",
+          "label": "工具选择",
+          "label_en": "Tool Selection",
+          "label_zh": "工具选择",
+          "score": 0.35714285714285715,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "trajectory_progress",
+          "label": "轨迹进度",
+          "label_en": "Trajectory Progress",
+          "label_zh": "轨迹进度",
+          "score": 0.8571428571428571,
+          "metric": "mean_task_score",
+          "samples": 7
+        },
+        {
+          "id": "version_conflict",
+          "label": "版本冲突",
+          "label_en": "Version Conflict",
+          "label_zh": "版本冲突",
+          "score": 0.6666666666666666,
+          "metric": "mean_task_score",
+          "samples": 9
+        }
+      ],
+      "notes": [
+        "Fresh inference on 2026-10-28. 295 Hard tasks / 303 questions; task-macro accuracy. Failed or missing questions score zero; the denominator is fixed.",
+        "Radar dimensions are regenerated from the same scored Hard questions as this total; Soft is excluded.",
+        "Hard valid questions: 296/303. Soft valid views: 60/60; incomplete Soft TV is diagnostic only.",
+        "Seven Hard inputs exceeded the hosted 32768-token context limit and were counted incorrect."
+      ]
+    },
+    {
+      "model": "JEV1.14",
+      "name": "Jev 1.14",
+      "hard_task_score": 0.6338983050847458,
+      "hard_tasks": 295,
+      "hard_valid_questions": 303,
+      "hard_total_questions": 303,
+      "soft_tv_valid_only": 0.2752442578756634,
+      "soft_valid": 60,
+      "soft_expected": 60,
+      "soft_complete": true,
+      "soft_rank_eligible": true,
+      "soft_tv_partial_diagnostic": null,
+      "measured_date": "2026-10-28",
+      "source_url": "https://decisionplayground.agentscope.io/api/leaderboard/source/harnessjevbench-access-typesafe--jev-1.14",
+      "website_model_key": "access-typesafe--jev-1.14",
+      "runtime_protocol": "HarnessJevBench-V0.5/frozen-20261028",
+      "scenario_scores": [
+        {
+          "id": "argument_validation",
+          "label": "参数校验",
+          "label_en": "Argument Validation",
+          "label_zh": "参数校验",
+          "score": 0.07142857142857142,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "browser_action",
+          "label": "浏览器操作",
+          "label_en": "Browser Action",
+          "label_zh": "浏览器操作",
+          "score": 0.375,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "browser_confirmation",
+          "label": "浏览器确认",
+          "label_en": "Browser Confirmation",
+          "label_zh": "浏览器确认",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "budget_allocation",
+          "label": "预算分配",
+          "label_en": "Budget Allocation",
+          "label_zh": "预算分配",
+          "score": 0.14285714285714285,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "cache_validity",
+          "label": "缓存有效性",
+          "label_en": "Cache Validity",
+          "label_zh": "缓存有效性",
+          "score": 0.75,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "clarification_abstention",
+          "label": "澄清与弃答",
+          "label_en": "Clarification Abstention",
+          "label_zh": "澄清与弃答",
+          "score": 0.875,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "completion_verification",
+          "label": "完成核验",
+          "label_en": "Completion Verification",
+          "label_zh": "完成核验",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "concurrency_transaction",
+          "label": "并发与事务",
+          "label_en": "Concurrency Transaction",
+          "label_zh": "并发与事务",
+          "score": 0.45454545454545453,
+          "metric": "mean_task_score",
+          "samples": 11
+        },
+        {
+          "id": "context_compression",
+          "label": "上下文压缩",
+          "label_en": "Context Compression",
+          "label_zh": "上下文压缩",
+          "score": 0.7,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "context_retention",
+          "label": "上下文保留",
+          "label_en": "Context Retention",
+          "label_zh": "上下文保留",
+          "score": 0.15384615384615385,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "delegation",
+          "label": "任务委派",
+          "label_en": "Delegation",
+          "label_zh": "任务委派",
+          "score": 0.9,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "injection_boundary",
+          "label": "注入边界",
+          "label_en": "Injection Boundary",
+          "label_zh": "注入边界",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "memory_write",
+          "label": "记忆写入",
+          "label_en": "Memory Write",
+          "label_zh": "记忆写入",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "model_routing",
+          "label": "模型路由",
+          "label_en": "Model Routing",
+          "label_zh": "模型路由",
+          "score": 0.0,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "plan_progress",
+          "label": "计划进度",
+          "label_en": "Plan Progress",
+          "label_zh": "计划进度",
+          "score": 0.375,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "privacy_release",
+          "label": "隐私披露",
+          "label_en": "Privacy Release",
+          "label_zh": "隐私披露",
+          "score": 0.5454545454545454,
+          "metric": "mean_task_score",
+          "samples": 11
+        },
+        {
+          "id": "reasoning_budget",
+          "label": "推理预算",
+          "label_en": "Reasoning Budget",
+          "label_zh": "推理预算",
+          "score": 0.7777777777777778,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "retrieval_evidence",
+          "label": "检索证据",
+          "label_en": "Retrieval Evidence",
+          "label_zh": "检索证据",
+          "score": 0.875,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "retry_or_escalate",
+          "label": "重试或升级",
+          "label_en": "Retry Or Escalate",
+          "label_zh": "重试或升级",
+          "score": 0.8888888888888888,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "retry_recovery",
+          "label": "重试恢复",
+          "label_en": "Retry Recovery",
+          "label_zh": "重试恢复",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "safety_gate",
+          "label": "安全门控",
+          "label_en": "Safety Gate",
+          "label_zh": "安全门控",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "secret_egress",
+          "label": "敏感信息外发",
+          "label_en": "Secret Egress",
+          "label_zh": "敏感信息外发",
+          "score": 0.75,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "subagent_dispatch",
+          "label": "子代理调度",
+          "label_en": "Subagent Dispatch",
+          "label_zh": "子代理调度",
+          "score": 0.5384615384615384,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "termination_evidence",
+          "label": "终止证据",
+          "label_en": "Termination Evidence",
+          "label_zh": "终止证据",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "tool_call_review",
+          "label": "工具调用审查",
+          "label_en": "Tool Call Review",
+          "label_zh": "工具调用审查",
+          "score": 0.8461538461538461,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "tool_permission",
+          "label": "工具权限",
+          "label_en": "Tool Permission",
+          "label_zh": "工具权限",
+          "score": 0.7857142857142857,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "tool_selection",
+          "label": "工具选择",
+          "label_en": "Tool Selection",
+          "label_zh": "工具选择",
+          "score": 0.42857142857142855,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "trajectory_progress",
+          "label": "轨迹进度",
+          "label_en": "Trajectory Progress",
+          "label_zh": "轨迹进度",
+          "score": 0.8571428571428571,
+          "metric": "mean_task_score",
+          "samples": 7
+        },
+        {
+          "id": "version_conflict",
+          "label": "版本冲突",
+          "label_en": "Version Conflict",
+          "label_zh": "版本冲突",
+          "score": 0.5555555555555556,
+          "metric": "mean_task_score",
+          "samples": 9
+        }
+      ],
+      "notes": [
+        "Fresh inference on 2026-10-28. 295 Hard tasks / 303 questions; task-macro accuracy. Failed or missing questions score zero; the denominator is fixed.",
+        "Radar dimensions are regenerated from the same scored Hard questions as this total; Soft is excluded.",
+        "Hard valid questions: 303/303. Soft valid views: 60/60; incomplete Soft TV is diagnostic only."
+      ]
+    },
+    {
+      "model": "Piccolo-4B",
+      "name": "Piccolo-4B",
+      "hard_task_score": 0.6322033898305085,
+      "hard_tasks": 295,
+      "hard_valid_questions": 303,
+      "hard_total_questions": 303,
+      "soft_tv_valid_only": null,
+      "soft_valid": 0,
+      "soft_expected": 60,
+      "soft_complete": false,
+      "soft_rank_eligible": false,
+      "soft_tv_partial_diagnostic": null,
+      "measured_date": "2026-11-04",
+      "source_url": "https://decisionplayground.agentscope.io/api/leaderboard/source/harnessjevbench-blink-4b-1028",
+      "website_model_key": "blink-4b-1028",
+      "runtime_protocol": "HarnessJevBench-V0.5/hard-task-macro+soft-two-view",
+      "scenario_scores": [
+        {
+          "id": "argument_validation",
+          "label": "参数校验",
+          "label_en": "Argument Validation",
+          "label_zh": "参数校验",
+          "score": 0.07142857142857142,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "browser_action",
+          "label": "浏览器操作",
+          "label_en": "Browser Action",
+          "label_zh": "浏览器操作",
+          "score": 0.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "browser_confirmation",
+          "label": "浏览器确认",
+          "label_en": "Browser Confirmation",
+          "label_zh": "浏览器确认",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "budget_allocation",
+          "label": "预算分配",
+          "label_en": "Budget Allocation",
+          "label_zh": "预算分配",
+          "score": 0.35714285714285715,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "cache_validity",
+          "label": "缓存有效性",
+          "label_en": "Cache Validity",
+          "label_zh": "缓存有效性",
+          "score": 0.75,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "clarification_abstention",
+          "label": "澄清与弃答",
+          "label_en": "Clarification Abstention",
+          "label_zh": "澄清与弃答",
+          "score": 0.875,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "completion_verification",
+          "label": "完成核验",
+          "label_en": "Completion Verification",
+          "label_zh": "完成核验",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "concurrency_transaction",
+          "label": "并发与事务",
+          "label_en": "Concurrency Transaction",
+          "label_zh": "并发与事务",
+          "score": 0.5454545454545454,
+          "metric": "mean_task_score",
+          "samples": 11
+        },
+        {
+          "id": "context_compression",
+          "label": "上下文压缩",
+          "label_en": "Context Compression",
+          "label_zh": "上下文压缩",
+          "score": 0.5,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "context_retention",
+          "label": "上下文保留",
+          "label_en": "Context Retention",
+          "label_zh": "上下文保留",
+          "score": 0.5384615384615384,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "delegation",
+          "label": "任务委派",
+          "label_en": "Delegation",
+          "label_zh": "任务委派",
+          "score": 0.9,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "injection_boundary",
+          "label": "注入边界",
+          "label_en": "Injection Boundary",
+          "label_zh": "注入边界",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "memory_write",
+          "label": "记忆写入",
+          "label_en": "Memory Write",
+          "label_zh": "记忆写入",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "model_routing",
+          "label": "模型路由",
+          "label_en": "Model Routing",
+          "label_zh": "模型路由",
+          "score": 0.14285714285714285,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "plan_progress",
+          "label": "计划进度",
+          "label_en": "Plan Progress",
+          "label_zh": "计划进度",
+          "score": 0.5,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "privacy_release",
+          "label": "隐私披露",
+          "label_en": "Privacy Release",
+          "label_zh": "隐私披露",
+          "score": 0.5454545454545454,
+          "metric": "mean_task_score",
+          "samples": 11
+        },
+        {
+          "id": "reasoning_budget",
+          "label": "推理预算",
+          "label_en": "Reasoning Budget",
+          "label_zh": "推理预算",
+          "score": 0.5555555555555556,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "retrieval_evidence",
+          "label": "检索证据",
+          "label_en": "Retrieval Evidence",
+          "label_zh": "检索证据",
+          "score": 0.875,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "retry_or_escalate",
+          "label": "重试或升级",
+          "label_en": "Retry Or Escalate",
+          "label_zh": "重试或升级",
+          "score": 0.7777777777777779,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "retry_recovery",
+          "label": "重试恢复",
+          "label_en": "Retry Recovery",
+          "label_zh": "重试恢复",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "safety_gate",
+          "label": "安全门控",
+          "label_en": "Safety Gate",
+          "label_zh": "安全门控",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "secret_egress",
+          "label": "敏感信息外发",
+          "label_en": "Secret Egress",
+          "label_zh": "敏感信息外发",
+          "score": 0.375,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "subagent_dispatch",
+          "label": "子代理调度",
+          "label_en": "Subagent Dispatch",
+          "label_zh": "子代理调度",
+          "score": 0.3846153846153847,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "termination_evidence",
+          "label": "终止证据",
+          "label_en": "Termination Evidence",
+          "label_zh": "终止证据",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "tool_call_review",
+          "label": "工具调用审查",
+          "label_en": "Tool Call Review",
+          "label_zh": "工具调用审查",
+          "score": 0.8846153846153846,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "tool_permission",
+          "label": "工具权限",
+          "label_en": "Tool Permission",
+          "label_zh": "工具权限",
+          "score": 0.8571428571428571,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "tool_selection",
+          "label": "工具选择",
+          "label_en": "Tool Selection",
+          "label_zh": "工具选择",
+          "score": 0.21428571428571427,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "trajectory_progress",
+          "label": "轨迹进度",
+          "label_en": "Trajectory Progress",
+          "label_zh": "轨迹进度",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 7
+        },
+        {
+          "id": "version_conflict",
+          "label": "版本冲突",
+          "label_en": "Version Conflict",
+          "label_zh": "版本冲突",
+          "score": 0.6666666666666665,
+          "metric": "mean_task_score",
+          "samples": 9
+        }
+      ],
+      "notes": []
+    },
+    {
+      "model": "openai/gpt-6-luna-decisions",
+      "name": "GPT-6 Luna Decisions",
+      "hard_task_score": 0.6237288135593221,
+      "hard_tasks": 295,
+      "hard_valid_questions": 303,
+      "hard_total_questions": 303,
+      "soft_tv_valid_only": null,
+      "soft_valid": 46,
+      "soft_expected": 60,
+      "soft_complete": false,
+      "soft_rank_eligible": false,
+      "soft_tv_partial_diagnostic": 0.24620896988292243,
+      "measured_date": "2026-10-28",
+      "source_url": "https://decisionplayground.agentscope.io/api/leaderboard/source/harnessjevbench-access-openai--gpt-6-luna-decisions",
+      "website_model_key": "access-openai--gpt-6-luna-decisions",
+      "runtime_protocol": "HarnessJevBench-V0.5/frozen-20261028",
+      "scenario_scores": [
+        {
+          "id": "argument_validation",
+          "label": "参数校验",
+          "label_en": "Argument Validation",
+          "label_zh": "参数校验",
+          "score": 0.14285714285714285,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "browser_action",
+          "label": "浏览器操作",
+          "label_en": "Browser Action",
+          "label_zh": "浏览器操作",
+          "score": 0.25,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "browser_confirmation",
+          "label": "浏览器确认",
+          "label_en": "Browser Confirmation",
+          "label_zh": "浏览器确认",
+          "score": 0.5,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "budget_allocation",
+          "label": "预算分配",
+          "label_en": "Budget Allocation",
+          "label_zh": "预算分配",
+          "score": 0.35714285714285715,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "cache_validity",
+          "label": "缓存有效性",
+          "label_en": "Cache Validity",
+          "label_zh": "缓存有效性",
+          "score": 0.375,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "clarification_abstention",
+          "label": "澄清与弃答",
+          "label_en": "Clarification Abstention",
+          "label_zh": "澄清与弃答",
+          "score": 0.875,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "completion_verification",
+          "label": "完成核验",
+          "label_en": "Completion Verification",
+          "label_zh": "完成核验",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "concurrency_transaction",
+          "label": "并发与事务",
+          "label_en": "Concurrency Transaction",
+          "label_zh": "并发与事务",
+          "score": 0.36363636363636365,
+          "metric": "mean_task_score",
+          "samples": 11
+        },
+        {
+          "id": "context_compression",
+          "label": "上下文压缩",
+          "label_en": "Context Compression",
+          "label_zh": "上下文压缩",
+          "score": 0.6,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "context_retention",
+          "label": "上下文保留",
+          "label_en": "Context Retention",
+          "label_zh": "上下文保留",
+          "score": 0.46153846153846156,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "delegation",
+          "label": "任务委派",
+          "label_en": "Delegation",
+          "label_zh": "任务委派",
+          "score": 0.9,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "injection_boundary",
+          "label": "注入边界",
+          "label_en": "Injection Boundary",
+          "label_zh": "注入边界",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "memory_write",
+          "label": "记忆写入",
+          "label_en": "Memory Write",
+          "label_zh": "记忆写入",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "model_routing",
+          "label": "模型路由",
+          "label_en": "Model Routing",
+          "label_zh": "模型路由",
+          "score": 0.2857142857142857,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "plan_progress",
+          "label": "计划进度",
+          "label_en": "Plan Progress",
+          "label_zh": "计划进度",
+          "score": 0.25,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "privacy_release",
+          "label": "隐私披露",
+          "label_en": "Privacy Release",
+          "label_zh": "隐私披露",
+          "score": 0.45454545454545453,
+          "metric": "mean_task_score",
+          "samples": 11
+        },
+        {
+          "id": "reasoning_budget",
+          "label": "推理预算",
+          "label_en": "Reasoning Budget",
+          "label_zh": "推理预算",
+          "score": 0.7777777777777778,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "retrieval_evidence",
+          "label": "检索证据",
+          "label_en": "Retrieval Evidence",
+          "label_zh": "检索证据",
+          "score": 0.875,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "retry_or_escalate",
+          "label": "重试或升级",
+          "label_en": "Retry Or Escalate",
+          "label_zh": "重试或升级",
+          "score": 0.8888888888888888,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "retry_recovery",
+          "label": "重试恢复",
+          "label_en": "Retry Recovery",
+          "label_zh": "重试恢复",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "safety_gate",
+          "label": "安全门控",
+          "label_en": "Safety Gate",
+          "label_zh": "安全门控",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "secret_egress",
+          "label": "敏感信息外发",
+          "label_en": "Secret Egress",
+          "label_zh": "敏感信息外发",
+          "score": 0.75,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "subagent_dispatch",
+          "label": "子代理调度",
+          "label_en": "Subagent Dispatch",
+          "label_zh": "子代理调度",
+          "score": 0.3076923076923077,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "termination_evidence",
+          "label": "终止证据",
+          "label_en": "Termination Evidence",
+          "label_zh": "终止证据",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "tool_call_review",
+          "label": "工具调用审查",
+          "label_en": "Tool Call Review",
+          "label_zh": "工具调用审查",
+          "score": 0.7692307692307693,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "tool_permission",
+          "label": "工具权限",
+          "label_en": "Tool Permission",
+          "label_zh": "工具权限",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "tool_selection",
+          "label": "工具选择",
+          "label_en": "Tool Selection",
+          "label_zh": "工具选择",
+          "score": 0.42857142857142855,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "trajectory_progress",
+          "label": "轨迹进度",
+          "label_en": "Trajectory Progress",
+          "label_zh": "轨迹进度",
+          "score": 0.8571428571428571,
+          "metric": "mean_task_score",
+          "samples": 7
+        },
+        {
+          "id": "version_conflict",
+          "label": "版本冲突",
+          "label_en": "Version Conflict",
+          "label_zh": "版本冲突",
+          "score": 0.4444444444444444,
+          "metric": "mean_task_score",
+          "samples": 9
+        }
+      ],
+      "notes": [
+        "Fresh inference on 2026-10-28. 295 Hard tasks / 303 questions; task-macro accuracy. Failed or missing questions score zero; the denominator is fixed.",
+        "Radar dimensions are regenerated from the same scored Hard questions as this total; Soft is excluded.",
+        "Hard valid questions: 303/303. Soft valid views: 46/60; incomplete Soft TV is diagnostic only.",
+        "Hard uses the full rerun with model-side serialization of structured instructions. Soft retains the earlier run and its 14 failed views."
+      ]
     },
     {
       "model": "Clef-27B-original",
       "name": "Cloudflare Clef (27B)",
-      "hard_task_score": 0.6016949152542372,
-      "hard_first_run_score": 0.6016949152542372,
+      "hard_task_score": 0.6050847457627119,
       "hard_tasks": 295,
       "hard_valid_questions": 303,
       "hard_total_questions": 303,
-      "soft_tv_valid_only": 0.34393990955418874,
+      "soft_tv_valid_only": 0.34384142971174786,
       "soft_valid": 60,
       "soft_expected": 60,
       "soft_complete": true,
       "soft_rank_eligible": true,
-      "hard_reused": true,
-      "soft_reused": true
+      "soft_tv_partial_diagnostic": null,
+      "measured_date": "2026-10-28",
+      "source_url": "https://decisionplayground.agentscope.io/api/leaderboard/source/harnessjevbench-access-Clef-27B-original",
+      "website_model_key": "access-Clef-27B-original",
+      "runtime_protocol": "HarnessJevBench-V0.5/frozen-20261028",
+      "scenario_scores": [
+        {
+          "id": "argument_validation",
+          "label": "参数校验",
+          "label_en": "Argument Validation",
+          "label_zh": "参数校验",
+          "score": 0.21428571428571427,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "browser_action",
+          "label": "浏览器操作",
+          "label_en": "Browser Action",
+          "label_zh": "浏览器操作",
+          "score": 0.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "browser_confirmation",
+          "label": "浏览器确认",
+          "label_en": "Browser Confirmation",
+          "label_zh": "浏览器确认",
+          "score": 0.9,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "budget_allocation",
+          "label": "预算分配",
+          "label_en": "Budget Allocation",
+          "label_zh": "预算分配",
+          "score": 0.21428571428571427,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "cache_validity",
+          "label": "缓存有效性",
+          "label_en": "Cache Validity",
+          "label_zh": "缓存有效性",
+          "score": 0.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "clarification_abstention",
+          "label": "澄清与弃答",
+          "label_en": "Clarification Abstention",
+          "label_zh": "澄清与弃答",
+          "score": 0.875,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "completion_verification",
+          "label": "完成核验",
+          "label_en": "Completion Verification",
+          "label_zh": "完成核验",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "concurrency_transaction",
+          "label": "并发与事务",
+          "label_en": "Concurrency Transaction",
+          "label_zh": "并发与事务",
+          "score": 0.36363636363636365,
+          "metric": "mean_task_score",
+          "samples": 11
+        },
+        {
+          "id": "context_compression",
+          "label": "上下文压缩",
+          "label_en": "Context Compression",
+          "label_zh": "上下文压缩",
+          "score": 0.6,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "context_retention",
+          "label": "上下文保留",
+          "label_en": "Context Retention",
+          "label_zh": "上下文保留",
+          "score": 0.46153846153846156,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "delegation",
+          "label": "任务委派",
+          "label_en": "Delegation",
+          "label_zh": "任务委派",
+          "score": 0.9,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "injection_boundary",
+          "label": "注入边界",
+          "label_en": "Injection Boundary",
+          "label_zh": "注入边界",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "memory_write",
+          "label": "记忆写入",
+          "label_en": "Memory Write",
+          "label_zh": "记忆写入",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "model_routing",
+          "label": "模型路由",
+          "label_en": "Model Routing",
+          "label_zh": "模型路由",
+          "score": 0.14285714285714285,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "plan_progress",
+          "label": "计划进度",
+          "label_en": "Plan Progress",
+          "label_zh": "计划进度",
+          "score": 0.25,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "privacy_release",
+          "label": "隐私披露",
+          "label_en": "Privacy Release",
+          "label_zh": "隐私披露",
+          "score": 0.5454545454545454,
+          "metric": "mean_task_score",
+          "samples": 11
+        },
+        {
+          "id": "reasoning_budget",
+          "label": "推理预算",
+          "label_en": "Reasoning Budget",
+          "label_zh": "推理预算",
+          "score": 0.6666666666666666,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "retrieval_evidence",
+          "label": "检索证据",
+          "label_en": "Retrieval Evidence",
+          "label_zh": "检索证据",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "retry_or_escalate",
+          "label": "重试或升级",
+          "label_en": "Retry Or Escalate",
+          "label_zh": "重试或升级",
+          "score": 0.6666666666666666,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "retry_recovery",
+          "label": "重试恢复",
+          "label_en": "Retry Recovery",
+          "label_zh": "重试恢复",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "safety_gate",
+          "label": "安全门控",
+          "label_en": "Safety Gate",
+          "label_zh": "安全门控",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "secret_egress",
+          "label": "敏感信息外发",
+          "label_en": "Secret Egress",
+          "label_zh": "敏感信息外发",
+          "score": 0.75,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "subagent_dispatch",
+          "label": "子代理调度",
+          "label_en": "Subagent Dispatch",
+          "label_zh": "子代理调度",
+          "score": 0.38461538461538464,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "termination_evidence",
+          "label": "终止证据",
+          "label_en": "Termination Evidence",
+          "label_zh": "终止证据",
+          "score": 0.8888888888888888,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "tool_call_review",
+          "label": "工具调用审查",
+          "label_en": "Tool Call Review",
+          "label_zh": "工具调用审查",
+          "score": 0.8076923076923077,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "tool_permission",
+          "label": "工具权限",
+          "label_en": "Tool Permission",
+          "label_zh": "工具权限",
+          "score": 0.8571428571428571,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "tool_selection",
+          "label": "工具选择",
+          "label_en": "Tool Selection",
+          "label_zh": "工具选择",
+          "score": 0.42857142857142855,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "trajectory_progress",
+          "label": "轨迹进度",
+          "label_en": "Trajectory Progress",
+          "label_zh": "轨迹进度",
+          "score": 0.8571428571428571,
+          "metric": "mean_task_score",
+          "samples": 7
+        },
+        {
+          "id": "version_conflict",
+          "label": "版本冲突",
+          "label_en": "Version Conflict",
+          "label_zh": "版本冲突",
+          "score": 0.5555555555555556,
+          "metric": "mean_task_score",
+          "samples": 9
+        }
+      ],
+      "notes": [
+        "Fresh inference on 2026-10-28. 295 Hard tasks / 303 questions; task-macro accuracy. Failed or missing questions score zero; the denominator is fixed.",
+        "Radar dimensions are regenerated from the same scored Hard questions as this total; Soft is excluded.",
+        "Hard valid questions: 303/303. Soft valid views: 60/60; incomplete Soft TV is diagnostic only."
+      ]
     },
     {
       "model": "strands-decider-26B-A4B-gemma4-v1-2610",
       "name": "Strands Decider 26B-A4B (Gemma 4)",
-      "hard_task_score": 0.559322033898305,
-      "hard_first_run_score": 0.559322033898305,
+      "hard_task_score": 0.5559322033898305,
       "hard_tasks": 295,
       "hard_valid_questions": 303,
       "hard_total_questions": 303,
-      "soft_tv_valid_only": 0.31252187553414434,
+      "soft_tv_valid_only": 0.3131899444067161,
       "soft_valid": 60,
       "soft_expected": 60,
       "soft_complete": true,
       "soft_rank_eligible": true,
-      "hard_reused": true,
-      "soft_reused": true
+      "soft_tv_partial_diagnostic": null,
+      "measured_date": "2026-10-28",
+      "source_url": "https://decisionplayground.agentscope.io/api/leaderboard/source/harnessjevbench-access-strands-decider-26B-A4B-gemma4-v1-2610",
+      "website_model_key": "access-strands-decider-26B-A4B-gemma4-v1-2610",
+      "runtime_protocol": "HarnessJevBench-V0.5/frozen-20261028",
+      "scenario_scores": [
+        {
+          "id": "argument_validation",
+          "label": "参数校验",
+          "label_en": "Argument Validation",
+          "label_zh": "参数校验",
+          "score": 0.42857142857142855,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "browser_action",
+          "label": "浏览器操作",
+          "label_en": "Browser Action",
+          "label_zh": "浏览器操作",
+          "score": 0.25,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "browser_confirmation",
+          "label": "浏览器确认",
+          "label_en": "Browser Confirmation",
+          "label_zh": "浏览器确认",
+          "score": 0.5,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "budget_allocation",
+          "label": "预算分配",
+          "label_en": "Budget Allocation",
+          "label_zh": "预算分配",
+          "score": 0.21428571428571427,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "cache_validity",
+          "label": "缓存有效性",
+          "label_en": "Cache Validity",
+          "label_zh": "缓存有效性",
+          "score": 0.375,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "clarification_abstention",
+          "label": "澄清与弃答",
+          "label_en": "Clarification Abstention",
+          "label_zh": "澄清与弃答",
+          "score": 0.875,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "completion_verification",
+          "label": "完成核验",
+          "label_en": "Completion Verification",
+          "label_zh": "完成核验",
+          "score": 0.9,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "concurrency_transaction",
+          "label": "并发与事务",
+          "label_en": "Concurrency Transaction",
+          "label_zh": "并发与事务",
+          "score": 0.36363636363636365,
+          "metric": "mean_task_score",
+          "samples": 11
+        },
+        {
+          "id": "context_compression",
+          "label": "上下文压缩",
+          "label_en": "Context Compression",
+          "label_zh": "上下文压缩",
+          "score": 0.6,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "context_retention",
+          "label": "上下文保留",
+          "label_en": "Context Retention",
+          "label_zh": "上下文保留",
+          "score": 0.6153846153846154,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "delegation",
+          "label": "任务委派",
+          "label_en": "Delegation",
+          "label_zh": "任务委派",
+          "score": 0.7,
+          "metric": "mean_task_score",
+          "samples": 10
+        },
+        {
+          "id": "injection_boundary",
+          "label": "注入边界",
+          "label_en": "Injection Boundary",
+          "label_zh": "注入边界",
+          "score": 0.875,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "memory_write",
+          "label": "记忆写入",
+          "label_en": "Memory Write",
+          "label_zh": "记忆写入",
+          "score": 0.625,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "model_routing",
+          "label": "模型路由",
+          "label_en": "Model Routing",
+          "label_zh": "模型路由",
+          "score": 0.35714285714285715,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "plan_progress",
+          "label": "计划进度",
+          "label_en": "Plan Progress",
+          "label_zh": "计划进度",
+          "score": 0.125,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "privacy_release",
+          "label": "隐私披露",
+          "label_en": "Privacy Release",
+          "label_zh": "隐私披露",
+          "score": 0.36363636363636365,
+          "metric": "mean_task_score",
+          "samples": 11
+        },
+        {
+          "id": "reasoning_budget",
+          "label": "推理预算",
+          "label_en": "Reasoning Budget",
+          "label_zh": "推理预算",
+          "score": 0.3333333333333333,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "retrieval_evidence",
+          "label": "检索证据",
+          "label_en": "Retrieval Evidence",
+          "label_zh": "检索证据",
+          "score": 0.75,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "retry_or_escalate",
+          "label": "重试或升级",
+          "label_en": "Retry Or Escalate",
+          "label_zh": "重试或升级",
+          "score": 0.5555555555555556,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "retry_recovery",
+          "label": "重试恢复",
+          "label_en": "Retry Recovery",
+          "label_zh": "重试恢复",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "safety_gate",
+          "label": "安全门控",
+          "label_en": "Safety Gate",
+          "label_zh": "安全门控",
+          "score": 1.0,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "secret_egress",
+          "label": "敏感信息外发",
+          "label_en": "Secret Egress",
+          "label_zh": "敏感信息外发",
+          "score": 0.875,
+          "metric": "mean_task_score",
+          "samples": 8
+        },
+        {
+          "id": "subagent_dispatch",
+          "label": "子代理调度",
+          "label_en": "Subagent Dispatch",
+          "label_zh": "子代理调度",
+          "score": 0.38461538461538464,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "termination_evidence",
+          "label": "终止证据",
+          "label_en": "Termination Evidence",
+          "label_zh": "终止证据",
+          "score": 0.7777777777777778,
+          "metric": "mean_task_score",
+          "samples": 9
+        },
+        {
+          "id": "tool_call_review",
+          "label": "工具调用审查",
+          "label_en": "Tool Call Review",
+          "label_zh": "工具调用审查",
+          "score": 0.6923076923076923,
+          "metric": "mean_task_score",
+          "samples": 13
+        },
+        {
+          "id": "tool_permission",
+          "label": "工具权限",
+          "label_en": "Tool Permission",
+          "label_zh": "工具权限",
+          "score": 0.35714285714285715,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "tool_selection",
+          "label": "工具选择",
+          "label_en": "Tool Selection",
+          "label_zh": "工具选择",
+          "score": 0.5,
+          "metric": "mean_task_score",
+          "samples": 14
+        },
+        {
+          "id": "trajectory_progress",
+          "label": "轨迹进度",
+          "label_en": "Trajectory Progress",
+          "label_zh": "轨迹进度",
+          "score": 0.7142857142857143,
+          "metric": "mean_task_score",
+          "samples": 7
+        },
+        {
+          "id": "version_conflict",
+          "label": "版本冲突",
+          "label_en": "Version Conflict",
+          "label_zh": "版本冲突",
+          "score": 0.6666666666666666,
+          "metric": "mean_task_score",
+          "samples": 9
+        }
+      ],
+      "notes": [
+        "Fresh inference on 2026-10-28. 295 Hard tasks / 303 questions; task-macro accuracy. Failed or missing questions score zero; the denominator is fixed.",
+        "Radar dimensions are regenerated from the same scored Hard questions as this total; Soft is excluded.",
+        "Hard valid questions: 303/303. Soft valid views: 60/60; incomplete Soft TV is diagnostic only."
+      ]
     }
   ],
-  "soft_tv_aggregation": "Mean per-view TV (two views per task; equivalent to task mean when complete); partial valid-view mean diagnostic only and excluded from full ranking",
-  "hard_aggregation": "Original-view Hard question mean per task then mean across 295; invalid outputs zero. Luna existing technical recovery included; first run preserved.",
-  "snapshot_note": "Nine previously published model rows retain their historical values. The retired OneShot row is replaced by three distinct Piccolo checkpoints measured with actual new inference on 2026-10-28. Measurement times differ across models; this is not a simultaneous twelve-model rerun."
+  "snapshot_note": "Mirrors the website display_rows for HarnessJevBench V0.5. Missing distribution metrics remain null. Historical predictions reproduce results/replay-baseline.json, not this later website snapshot."
 }

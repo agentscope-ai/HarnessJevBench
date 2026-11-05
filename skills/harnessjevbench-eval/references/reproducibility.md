@@ -25,9 +25,11 @@ The optional `HarnessJevBench-predictions-v0.5-piccolo.zip` contains `prediction
 
 Failures remain records with non-valid statuses. Luna has 60 saved distribution-view rows, of which 46 are valid. The README therefore shows “—” for its Distribution Distance; the original valid-only value remains available in the result file. Saved row counts do not establish successful coverage. These files contain normalized historical predictions rather than full HTTP logs.
 
-[`results/leaderboard.json`](../../../results/leaderboard.json) stores the fixed V0.5 historical scores. Its rows were measured at different times: nine historical rows are retained unchanged, and the three distinct Piccolo checkpoints were evaluated with actual new inference on 2026-10-28. The old OneShot row is retired rather than renamed. Each Piccolo row records its checkpoint/config hashes, runtime and inference controls. All three have 303/303 valid definite-answer questions and 60/60 valid distribution views. README ranks use Decision Accuracy, with shared ranks for ties. Use `replay --predictions /path/to/predictions.jsonl` for the extracted twelve-model bundle; `score` expects one model's individual task/view rows.
+[`results/leaderboard.json`](../../../results/leaderboard.json) mirrors the website’s eleven-model snapshot, synchronized on 2026-11-05. Exact metric values, coverage, measurement dates, source URLs and scenario scores are retained. Missing TV stays unavailable; partial TV is diagnostic only. Website scores are imported measurements, not recomputations of the old prediction bundle.
 
-The previous ten-model archive is a different historical snapshot and cannot reproduce the current twelve-row table. The three Piccolo rows use the measured rerun outputs, not the training team's baseline metrics.
+[`results/replay-baseline.json`](../../../results/replay-baseline.json) preserves the previous twelve-model snapshot matching the optional prediction archive. Use `replay --predictions /path/to/predictions.jsonl --leaderboard results/replay-baseline.json` to validate that historical baseline. The updated website measurements require their own corresponding prediction receipts for independent rescoring.
+
+The previous ten-model archive is a different historical snapshot and cannot reproduce the archived twelve-row table. The three Piccolo rows use the measured rerun outputs, not the training team's baseline metrics.
 
 ## Model names and checkpoint identity
 
@@ -39,7 +41,7 @@ Public model IDs and display names use **Piccolo-27B**, **Piccolo-9B** and **Pic
 | `Piccolo-9B` | `Blink-9B-1028` |
 | `Piccolo-4B` | `Blink-4B-1028` |
 
-This is a naming update: measured scores, checkpoint/config hashes, runtime, inference controls and the 2026-10-28 measurement date are unchanged. `checkpoint_revision` retains the original identifier for traceability. The matching optional replay archive uses the new public model IDs; older archives retain their historical IDs.
+For the archived replay baseline, this was a naming update: measured scores, checkpoint/config hashes, runtime, inference controls and the 2026-10-28 measurement date are unchanged. `checkpoint_revision` retains the original identifier for traceability. The matching optional replay archive uses the new public model IDs; older archives retain their historical IDs.
 
 中文：三个公开模型名统一为 Piccolo-27B、Piccolo-9B、Piccolo-4B；checkpoint 标识保留原始回执中的名称。本次只调整命名，不改变权重、预测或成绩，也未重新调用模型。
 
@@ -78,3 +80,5 @@ Publication **0.5.15** replaces the retired OneShot leaderboard row with measure
 Publication **0.5.17** renames the three public Blink model IDs/display names to Piccolo-27B, Piccolo-9B and Piccolo-4B, with original checkpoint identities preserved. README tables, model references and the optional replay archive follow the new names. Published scores, all prediction values, data and evaluation/model-service code are unchanged.
 
 Data use the [MIT license](../../../LICENSE.md#benchmark-data--mit). Code/documentation licensing remains as recorded in [LICENSE.md](../../../LICENSE.md); upstream models and dependencies keep their own terms.
+
+Publication **0.5.18** synchronizes the current website results and separates them from the unchanged archived replay baseline. Benchmark data and scoring rules remain unchanged.

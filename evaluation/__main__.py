@@ -130,13 +130,15 @@ def verify():
             raise ValueError(f'{split} split mismatch')
     return {'files_verified': len(manifest['files']), 'tasks': 325, 'questions': 333}
 
-def replay(output, predictions_path):
+def replay(output, predictions_path, leaderboard_path=None):
     if output.exists():
         raise FileExistsError('Use a fresh output directory')
     predictions_path = Path(predictions_path)
     if not predictions_path.is_file():
         raise FileNotFoundError('Historical predictions are distributed separately; pass the extracted predictions.jsonl file with --predictions: ' + str(predictions_path))
-    board = json.loads((ROOT / 'results/leaderboard.json').read_text())
+    board = json.loads((Path(leaderboard_path) if leaderboard_path else ROOT / 'results/leaderboard.json').read_text())
+    if board.get('source_kind') == 'website_snapshot' and leaderboard_path is None:
+        raise ValueError('Archived predictions require --leaderboard results/replay-baseline.json; they do not reproduce the current website snapshot.')
     result = []
     predictions = keyed(read(predictions_path), lambda x: x['model'])
     for entry in board['models']:
@@ -157,8 +159,8 @@ def replay(output, predictions_path):
         save(output / name / 'soft.json', soft)
         result.append({'model': entry['model'], **hard['metrics'],
                        **{k:v for k,v in soft['metrics'].items() if k.startswith('soft_')}})
-    save(output / 'leaderboard.json', {'snapshot':'current', 'models':result, 'new_model_calls':0})
-    return {'models_verified':len(result), 'snapshot':'current', 'new_model_calls':0}
+    save(output / 'leaderboard.json', {'snapshot':'selected' if leaderboard_path else 'current', 'models':result, 'new_model_calls':0})
+    return {'models_verified':len(result), 'snapshot':'selected' if leaderboard_path else 'current', 'new_model_calls':0}
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -166,6 +168,7 @@ def main():
     sub.add_parser('verify')
     p = sub.add_parser('replay', help='Recompute the leaderboard from a separately supplied historical prediction bundle')
     p.add_argument('--predictions', type=Path, required=True, help='Extracted historical predictions.jsonl; distributed separately from source')
+    p.add_argument('--leaderboard', type=Path, help='Reference snapshot matching the supplied predictions; use results/replay-baseline.json for the archived bundle')
     p.add_argument('--output', type=Path, required=True)
     p = sub.add_parser('export', help='Export label-free inference inputs from records')
     p.add_argument('--output', type=Path, required=True)
@@ -197,7 +200,7 @@ def main():
     elif args.command == 'verify':
         result = verify()
     elif args.command == 'replay':
-        result = replay(args.output, args.predictions)
+        result = replay(args.output, args.predictions, args.leaderboard)
     elif args.command == 'export':
         result = export_inputs(args.output, args.split, args.soft_views)
     else:
