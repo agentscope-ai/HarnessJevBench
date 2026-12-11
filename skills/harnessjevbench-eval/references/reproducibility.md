@@ -25,7 +25,7 @@ The optional `HarnessJevBench-predictions-v0.5-piccolo.zip` contains `prediction
 
 Failures remain records with non-valid statuses. Luna has 60 saved distribution-view rows, of which 46 are valid. The README therefore shows “—” for its Distribution Distance; the original valid-only value remains available in the result file. Saved row counts do not establish successful coverage. These files contain normalized historical predictions rather than full HTTP logs.
 
-[`results/leaderboard.json`](../../../results/leaderboard.json) mirrors the website’s eleven-model snapshot, synchronized on 2026-11-05. Exact metric values, coverage, measurement dates, source URLs and scenario scores are retained. Missing TV stays unavailable; partial TV is diagnostic only. Website scores are imported measurements, not recomputations of the old prediction bundle.
+[`results/leaderboard.json`](../../../results/leaderboard.json) includes the eleven-model website snapshot from 2026-11-05 and the VisionJEV-v0.2-9B submission. The VisionJEV row links to the pinned weights and author’s score files. Exact metric values, coverage, measurement dates, source URLs and scenario scores are retained. Missing TV stays unavailable; partial TV is diagnostic only. Website scores are imported measurements, not recomputations of the old prediction bundle.
 
 [`results/replay-baseline.json`](../../../results/replay-baseline.json) preserves the previous twelve-model snapshot matching the optional prediction archive. Use `replay --predictions /path/to/predictions.jsonl --leaderboard results/replay-baseline.json` to validate that historical baseline. The updated website measurements require their own corresponding prediction receipts for independent rescoring.
 

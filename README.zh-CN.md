@@ -8,7 +8,7 @@
 <p align="center">
   <a href="#quick-start"><img alt="tasks" src="https://img.shields.io/badge/tasks-325-2ea44f"></a>
   <a href="#harnessjevbench-design"><img alt="scenarios" src="https://img.shields.io/badge/scenarios-29-8250df"></a>
-  <a href="results/leaderboard.json"><img alt="evaluated models" src="https://img.shields.io/badge/evaluated_models-11-0969da"></a>
+  <a href="results/leaderboard.json"><img alt="evaluated models" src="https://img.shields.io/badge/evaluated_models-12-0969da"></a>
   <a href="https://decisionplayground.agentscope.io/"><img alt="leaderboard" src="https://img.shields.io/badge/leaderboard-live-cf222e"></a>
   <a href="https://github.com/agentscope-ai"><img alt="AgentScope" src="https://img.shields.io/badge/team-AgentScope-0969da?logo=github"></a>
   <a href="https://github.com/agentscope-ai/OpenJudge"><img alt="OpenJudge" src="https://img.shields.io/badge/related_project-OpenJudge-0969da?logo=github"></a>
@@ -114,7 +114,7 @@ Jev 类模型可以根据给定状态，为候选动作或判断输出选择与�
 
 ## Results / Leaderboard
 
-**[查看最新在线榜单](https://decisionplayground.agentscope.io/)**，选择 HarnessJevBench。下表同步自 **2026 年 11 月 5 日**的网站快照，共 11 个模型。
+**[查看最新在线榜单](https://decisionplayground.agentscope.io/)**，选择 HarnessJevBench。下表收录了 **2026 年 11 月 5 日**网站快照中的 11 个模型，以及经独立复核的 [VisionJEV-v0.2-9B 提交](https://github.com/agentscope-ai/HarnessJevBench/issues/1)。VisionJEV 一行采用作者提交的分数。
 
 | 排名 | 模型 | Decision Accuracy ↑ | Distribution Distance (TV) ↓ |
 |---:|---|---:|---:|
@@ -124,11 +124,12 @@ Jev 类模型可以根据给定状态，为候选动作或判断输出选择与�
 | 4 | Mercury Decide (Inception) | 73.73% | 0.3923 |
 | 5 | Piccolo-9B | 70.68% | — |
 | 6 | Microsoft Decision-1 | 69.49% | 0.3870 |
-| 7 | Jev 1.14 | 63.39% | 0.2752 |
-| 8 | Piccolo-4B | 63.22% | — |
-| 9 | GPT-6 Luna Decisions | 62.37% | — |
-| 10 | Cloudflare Clef (27B) | 60.51% | 0.3438 |
-| 11 | Strands Decider 26B-A4B (Gemma 4) | 55.59% | 0.3132 |
+| 7 | VisionJEV-v0.2-9B | 64.07% | 0.3906 |
+| 8 | Jev 1.14 | 63.39% | 0.2752 |
+| 9 | Piccolo-4B | 63.22% | — |
+| 10 | GPT-6 Luna Decisions | 62.37% | — |
+| 11 | Cloudflare Clef (27B) | 60.51% | 0.3438 |
+| 12 | Strands Decider 26B-A4B (Gemma 4) | 55.59% | 0.3132 |
 
 按决策准确率排序。“—”表示该项评测覆盖不完整。
 
@@ -233,7 +234,7 @@ CUDA_VISIBLE_DEVICES=0 python -m evaluation predict --model D3-Python \
 python -m evaluation replay --predictions /path/to/predictions.jsonl --leaderboard results/replay-baseline.json --output runs/replay-example
 ```
 
-先下载并解压单独提供的 `HarnessJevBench-predictions-v0.5-piccolo.zip`，将 `/path/to/predictions.jsonl` 替换为解压后的预测文件路径。复算重新计算十二模型成绩，并与 `results/replay-baseline.json` 核对历史分数和覆盖率，不调用模型。历史预测为可选材料，不包含在源码包中。 归档十二模型预测仅用于历史复算；当前十一模型网站榜单采用了后续测量结果。
+先下载并解压单独提供的 `HarnessJevBench-predictions-v0.5-piccolo.zip`，将 `/path/to/predictions.jsonl` 替换为解压后的预测文件路径。复算重新计算十二模型成绩，并与 `results/replay-baseline.json` 核对历史分数和覆盖率，不调用模型。历史预测为可选材料，不包含在源码包中。 归档十二模型预测仅用于历史复算；11 月 5 日网站快照采用了后续测量结果。
 
 </details>
 
