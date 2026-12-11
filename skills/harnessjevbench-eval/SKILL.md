@@ -9,7 +9,7 @@ Run commands from this repository's root: two directories above the folder conta
 
 Public metric names are **Decision Accuracy** (`hard`, `hard_task_score`) and **Distribution Distance (TV)** (`soft`, `soft_tv_valid_only`). Keep the existing split names, output fields and scoring rules. Use [model deployment](references/deployment.md) to start the historical ten-route examples (the OneShot route is retained for compatibility, not in the current table); read [reproduction notes](references/reproducibility.md) for schema inspection or historical comparisons.
 
-The current `results/leaderboard.json` mirrors the website snapshot (11 models, synchronized 2026-11-05). Archived predictions reproduce `results/replay-baseline.json` (12 historical models); pass it explicitly with `--leaderboard`. Do not claim offline replay validates the current website measurements.
+The current `results/leaderboard.json` includes the 11-model website snapshot from 2026-11-05 and the VisionJEV-v0.2-9B submission. Archived predictions reproduce `results/replay-baseline.json` (12 historical models); pass it explicitly with `--leaderboard`. Do not claim offline replay validates the current website measurements.
 
 ## Choose the requested operation
 
