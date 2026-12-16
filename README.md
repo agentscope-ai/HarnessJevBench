@@ -8,7 +8,7 @@
 <p align="center">
   <a href="#quick-start"><img alt="tasks" src="https://img.shields.io/badge/tasks-325-2ea44f"></a>
   <a href="#harnessjevbench-design"><img alt="scenarios" src="https://img.shields.io/badge/scenarios-29-8250df"></a>
-  <a href="results/leaderboard.json"><img alt="evaluated models" src="https://img.shields.io/badge/evaluated_models-11-0969da"></a>
+  <a href="results/leaderboard.json"><img alt="evaluated models" src="https://img.shields.io/badge/evaluated_models-12-0969da"></a>
   <a href="https://decisionplayground.agentscope.io/"><img alt="leaderboard" src="https://img.shields.io/badge/leaderboard-live-cf222e"></a>
   <a href="https://github.com/agentscope-ai"><img alt="AgentScope" src="https://img.shields.io/badge/team-AgentScope-0969da?logo=github"></a>
   <a href="https://github.com/agentscope-ai/OpenJudge"><img alt="OpenJudge" src="https://img.shields.io/badge/related_project-OpenJudge-0969da?logo=github"></a>
@@ -114,7 +114,7 @@ These metrics help identify model integrations worth validating further. Task su
 
 ## Results / Leaderboard
 
-**[View the live leaderboard](https://decisionplayground.agentscope.io/)** and select HarnessJevBench. The table mirrors the website snapshot synchronized on **November 5, 2026**, with 11 models.
+**[View the live leaderboard](https://decisionplayground.agentscope.io/)** and select HarnessJevBench. The table includes the 11 models from the **November 5, 2026** website snapshot and the independently checked [VisionJEV-v0.2-9B submission](https://github.com/agentscope-ai/HarnessJevBench/issues/1). The VisionJEV row reports the author’s scores.
 
 | Rank | Model | Decision Accuracy ↑ | Distribution Distance (TV) ↓ |
 |---:|---|---:|---:|
@@ -124,11 +124,12 @@ These metrics help identify model integrations worth validating further. Task su
 | 4 | Mercury Decide (Inception) | 73.73% | 0.3923 |
 | 5 | Piccolo-9B | 70.68% | — |
 | 6 | Microsoft Decision-1 | 69.49% | 0.3870 |
-| 7 | Jev 1.14 | 63.39% | 0.2752 |
-| 8 | Piccolo-4B | 63.22% | — |
-| 9 | GPT-6 Luna Decisions | 62.37% | — |
-| 10 | Cloudflare Clef (27B) | 60.51% | 0.3438 |
-| 11 | Strands Decider 26B-A4B (Gemma 4) | 55.59% | 0.3132 |
+| 7 | VisionJEV-v0.2-9B | 64.07% | 0.3906 |
+| 8 | Jev 1.14 | 63.39% | 0.2752 |
+| 9 | Piccolo-4B | 63.22% | — |
+| 10 | GPT-6 Luna Decisions | 62.37% | — |
+| 11 | Cloudflare Clef (27B) | 60.51% | 0.3438 |
+| 12 | Strands Decider 26B-A4B (Gemma 4) | 55.59% | 0.3132 |
 
 Ranked by Decision Accuracy. “—” indicates incomplete evaluation coverage for that metric.
 
@@ -233,7 +234,7 @@ The same directory contains `protocol.json`, `receipts.jsonl`, `predictions-hard
 python -m evaluation replay --predictions /path/to/predictions.jsonl --leaderboard results/replay-baseline.json --output runs/replay-example
 ```
 
-First download and extract the separately distributed `HarnessJevBench-predictions-v0.5-piccolo.zip`, then replace `/path/to/predictions.jsonl` with its extracted prediction file. Replay recomputes all twelve rows and checks scores and coverage against `results/replay-baseline.json`, without calling models. The historical predictions are optional and are not included in the source package. The archived twelve-model predictions reproduce the historical baseline only; the current eleven-model website snapshot has different measurements.
+First download and extract the separately distributed `HarnessJevBench-predictions-v0.5-piccolo.zip`, then replace `/path/to/predictions.jsonl` with its extracted prediction file. Replay recomputes all twelve rows and checks scores and coverage against `results/replay-baseline.json`, without calling models. The historical predictions are optional and are not included in the source package. The archived twelve-model predictions reproduce the historical baseline only; the November 5 website snapshot has different measurements.
 
 </details>
 

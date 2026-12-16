@@ -137,8 +137,8 @@ def replay(output, predictions_path, leaderboard_path=None):
     if not predictions_path.is_file():
         raise FileNotFoundError('Historical predictions are distributed separately; pass the extracted predictions.jsonl file with --predictions: ' + str(predictions_path))
     board = json.loads((Path(leaderboard_path) if leaderboard_path else ROOT / 'results/leaderboard.json').read_text())
-    if board.get('source_kind') == 'website_snapshot' and leaderboard_path is None:
-        raise ValueError('Archived predictions require --leaderboard results/replay-baseline.json; they do not reproduce the current website snapshot.')
+    if board.get('source_kind') in ('website_snapshot', 'website_snapshot_with_submissions') and leaderboard_path is None:
+        raise ValueError('Archived predictions require --leaderboard results/replay-baseline.json; they do not reproduce the current leaderboard.')
     result = []
     predictions = keyed(read(predictions_path), lambda x: x['model'])
     for entry in board['models']:
